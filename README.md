@@ -9,6 +9,7 @@ On 800 held-out payment lines of synthetic order-to-cash data:
 | Lines auto-applied | 46.1% | 61.6% | 64.0% | **64.4%** |
 | Value auto-applied | 51.3% | 65.9% | 68.4% | **69.4%** |
 | Precision of auto-applications | 100.00% | 100.00% | 100.00% | **100.00%** |
+| Recall (auto-applicable lines that were auto-applied) | 55.8% | 74.6% | 77.5% | **78.0%** |
 | Wrong auto-applications | 0 | 0 | 0 | **0** |
 | Sent to review (with suggestions) | – | – | 22.0% | 21.6% |
 | Left for full manual work | 53.9% | 38.4% | 14.1% | 14.1% |
@@ -43,6 +44,27 @@ remittance information:
 Unapplied cash overstates receivables and DSO, delays collections and slows the month-end close.
 A **wrong** application is worse: it corrupts a customer's balance and can trigger wrong dunning letters.
 So the design goal is **precision first, then coverage**.
+
+## Where this sits in order-to-cash
+
+```mermaid
+flowchart LR
+    A[Customer order<br/>& credit check] --> B[Invoice issued<br/>AR open item]
+    B --> C[Customer pays<br/>bank statement line<br/>+ remittance advice]
+    C --> D{{"<b>Cash-application matcher</b><br/>(this project)"}}
+    D -- confident + controls pass --> E[Post: clear invoice<br/>Dr Cash / Cr AR]
+    D -- uncertain --> F[Analyst reviews<br/>suggested match]
+    D -- no match --> G[Unapplied cash<br/>research / contact customer]
+    F -- approves --> E
+    G -- resolved --> E
+    E --> H[Collections work only<br/>truly overdue items]
+    E --> I[Month-end: AR sub-ledger<br/>reconciled to general ledger]
+    style D fill:#dbe8fb,stroke:#2E6FD8
+    style F fill:#fdf1d8,stroke:#D98E04
+    style G fill:#eeeeee,stroke:#999
+```
+
+A person approves every amber or grey path. Only the blue engine's confident, policy-compliant matches post on their own.
 
 ## How it works
 
@@ -79,14 +101,32 @@ flowchart LR
 | AI making things up | Claude only chooses among engine candidates; ids are validated; it can't post |
 | Confidential data | Synthetic data only. Real use would need the company's approved AI environment |
 
-Every decision in `outputs/match_results.csv` records the invoices, score, decision and reason.
+**Segregation of duties.** The engine *proposes*; it doesn't own policy. Fee and discount tolerances, the precision target
+and the "disputes go to a person" rule are set by finance and fixed in code. Anything outside policy needs an
+analyst's approval, and the analyst can't change the tolerances. In production, the person who maintains the engine
+would also be separate from the person who approves its threshold changes.
+
+**Audit trail.** Every decision in `outputs/match_results.csv` (and the `match_results` table) records:
+
+| Field | Meaning |
+|---|---|
+| `invoices`, `score` | what was matched and how confident the model was |
+| `decision`, `reason`, `control_result` | auto-applied / review / exception, and which control allowed or blocked it |
+| `decided_by` | engine version and threshold, or the analyst queue it is waiting in |
+| `decided_at` | timestamp of the run |
+| `approval_status` | auto-posted under policy, or awaiting analyst approval |
+| `suggestions` | the top three candidates shown to the reviewer |
+
+`sql/queries.sql → audit_trail_sample` pulls a random sample of auto-postings the way an auditor would.
 
 ## Finance reporting (SQL)
 
-`sql/queries.sql` runs on the SQLite database built from the run and exports Tableau-ready CSVs to `outputs/tableau/`:
+`sql/schema.sql` defines the tables (customers, invoices, bank payments, FX rates, match results with audit fields). `sql/queries.sql` runs on the SQLite database built from the run and exports Tableau-ready CSVs to `outputs/tableau/`:
 
 - KPI summary by decision (lines and SGD value)
 - Daily cash received: auto-applied vs in review vs unapplied
+- Auto-match rate trend by day (lines and value)
+- Audit-trail sample of auto-postings
 - Unapplied cash ageing
 - Exception reasons (the improvement backlog)
 - Auto-match rate by customer (who to ask for better remittance advice)

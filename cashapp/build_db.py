@@ -16,12 +16,14 @@ def main() -> None:
     db = OUT / "cashapp.db"
     db.unlink(missing_ok=True)
     con = sqlite3.connect(db)
-    pd.read_csv(DATA / "customers.csv").to_sql("customers", con, index=False)
-    pd.read_csv(DATA / "invoices.csv").to_sql("invoices", con, index=False)
-    pd.read_csv(DATA / "bank_payments.csv").to_sql("bank_payments", con, index=False)
+    con.executescript(Path("sql/schema.sql").read_text())
+    load = lambda df, table: df.to_sql(table, con, index=False, if_exists="append")
+    load(pd.read_csv(DATA / "customers.csv"), "customers")
+    load(pd.read_csv(DATA / "invoices.csv"), "invoices")
+    load(pd.read_csv(DATA / "bank_payments.csv"), "bank_payments")
     mr = pd.read_csv(OUT / "match_results.csv")
-    mr.drop(columns=["true_invoices", "scenario", "deduction_reason"]).to_sql("match_results", con, index=False)
-    pd.DataFrame({"currency": list(FX_TO_SGD), "to_sgd": list(FX_TO_SGD.values())}).to_sql("fx_rates", con, index=False)
+    load(mr.drop(columns=["true_invoices", "scenario", "deduction_reason"]), "match_results")
+    load(pd.DataFrame({"currency": list(FX_TO_SGD), "to_sgd": list(FX_TO_SGD.values())}), "fx_rates")
 
     tab = OUT / "tableau"
     tab.mkdir(exist_ok=True)

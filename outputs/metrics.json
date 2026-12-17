@@ -1,6 +1,7 @@
 {
   "rules": {
     "payments": 797,
+    "auto_recall": 0.5578,
     "auto_match_rate": 0.4605,
     "auto_match_rate_by_value": 0.5128,
     "auto_precision": 1.0,
@@ -11,6 +12,7 @@
   },
   "rules_plus": {
     "payments": 797,
+    "auto_recall": 0.7462,
     "auto_match_rate": 0.6161,
     "auto_match_rate_by_value": 0.6586,
     "auto_precision": 1.0,
@@ -21,6 +23,7 @@
   },
   "ml_only": {
     "payments": 797,
+    "auto_recall": 0.7751,
     "auto_match_rate": 0.6399,
     "auto_match_rate_by_value": 0.6842,
     "auto_precision": 1.0,
@@ -31,6 +34,7 @@
   },
   "ml": {
     "payments": 797,
+    "auto_recall": 0.7796,
     "auto_match_rate": 0.6437,
     "auto_match_rate_by_value": 0.6938,
     "auto_precision": 1.0,

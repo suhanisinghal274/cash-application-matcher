@@ -22,6 +22,26 @@ FROM match_results
 GROUP BY value_date
 ORDER BY value_date;
 
+-- name: match_rate_trend
+-- Auto-match rate per value date, by line count and by value. The trend line for the dashboard.
+SELECT value_date,
+       COUNT(*)                                                                   AS bank_lines,
+       ROUND(100.0 * SUM(decision = 'auto_applied') / COUNT(*), 1)                AS auto_match_pct_lines,
+       ROUND(100.0 * SUM(CASE WHEN decision = 'auto_applied' THEN amount_sgd ELSE 0 END)
+             / SUM(amount_sgd), 1)                                                AS auto_match_pct_value
+FROM match_results
+GROUP BY value_date
+ORDER BY value_date;
+
+-- name: audit_trail_sample
+-- What an auditor would sample: every auto-posting with who, when and which control allowed it.
+SELECT payment_id, value_date, amount, currency, invoices, ROUND(score, 3) AS score,
+       decided_by, decided_at, approval_status, control_result
+FROM match_results
+WHERE decision = 'auto_applied'
+ORDER BY RANDOM()
+LIMIT 25;
+
 -- name: unapplied_cash_ageing
 -- Cash received but not yet applied (review + exception), aged from value date.
 SELECT CASE

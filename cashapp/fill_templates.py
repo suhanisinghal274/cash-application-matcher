@@ -18,7 +18,7 @@ def fmt(key: str, v):
         return "n/a"
     if "precision" in key:
         return f"{v:.2%}"
-    if any(k in key for k in ("rate", "top1", "top3", "correct", "accuracy")):
+    if any(k in key for k in ("rate", "recall", "top1", "top3", "correct", "accuracy")):
         return f"{v:.1%}"
     return str(v)
 

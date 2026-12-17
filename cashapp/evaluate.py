@@ -106,8 +106,10 @@ def score_layer(dec: pd.DataFrame, truth: pd.DataFrame, payments: pd.DataFrame) 
     exc = (d.decision.isin(["exception", "manual"])).sum()
     minutes_before = n * MIN_MANUAL
     minutes_after = review * MIN_REVIEW + exc * (MIN_MANUAL if "manual" in set(d.decision) else MIN_EXCEPTION)
+    applicable = (d.expected_handling == "apply").sum()
     return {
         "payments": int(n),
+        "auto_recall": round(float(correct.sum()) / applicable, 4) if applicable else 0.0,
         "auto_match_rate": round(len(auto) / n, 4),
         "auto_match_rate_by_value": round(auto.sgd.sum() / d.sgd.sum(), 4),
         "auto_precision": round(float(correct.mean()) if len(auto) else 1.0, 4),
@@ -116,6 +118,21 @@ def score_layer(dec: pd.DataFrame, truth: pd.DataFrame, payments: pd.DataFrame) 
         "exception_or_manual_rate": round(exc / n, 4),
         "est_hours_saved_per_1000_lines": round((minutes_before - minutes_after) / 60 / n * 1000, 1),
     }
+
+
+ENGINE_VERSION = "cash-app-engine 1.0"
+
+
+def add_audit_fields(dec: pd.DataFrame, threshold: float) -> pd.DataFrame:
+    """Who decided, when, under which rule, and what still needs approval.
+    The engine proposes; only policy-compliant matches post without a person (segregation of duties)."""
+    run_at = pd.Timestamp.now(tz="Asia/Singapore").isoformat(timespec="seconds")
+    auto = dec.decision == "auto_applied"
+    dec["decided_at"] = run_at
+    dec["decided_by"] = np.where(auto, f"{ENGINE_VERSION} (threshold {threshold})", "pending: AR analyst")
+    dec["approval_status"] = np.where(auto, "auto-posted under policy", "awaiting analyst approval")
+    dec["control_result"] = dec.reason
+    return dec
 
 
 def main() -> None:
@@ -181,6 +198,7 @@ def main() -> None:
     all_dec = decide(props, payments, threshold, rule_pick=rule_pick).merge(payments, on="payment_id").merge(
         truth[["payment_id", "scenario", "true_invoices", "deduction_reason"]], on="payment_id")
     all_dec["amount_sgd"] = (all_dec.amount * all_dec.currency.map(FX_TO_SGD)).round(2)
+    all_dec = add_audit_fields(all_dec, threshold)
     all_dec.to_csv(OUT / "match_results.csv", index=False)
     all_dec[all_dec.decision == "review"].to_csv(OUT / "review_queue.csv", index=False)
     props.drop(columns=["label"]).to_csv(OUT / "proposals_scored.csv", index=False)
