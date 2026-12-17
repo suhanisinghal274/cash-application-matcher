@@ -106,7 +106,8 @@ pip install -r requirements.txt
 python -m cashapp.generate_data      # synthetic customers, invoices, bank lines, ground truth
 python -m cashapp.evaluate           # train, choose threshold, score three layers  (~5 min)
 python -m cashapp.build_db           # SQLite + finance queries + Tableau extracts
-streamlit run app/streamlit_app.py   # dashboard
+python -m cashapp.make_figures      # summary image + LinkedIn carousel PDF
+streamlit run app/streamlit_app.py   # interactive dashboard
 ```
 
 Optional Claude review assistant (`ant auth login`, or set `ANTHROPIC_API_KEY`):
