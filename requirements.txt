@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+streamlit>=1.40
+matplotlib>=3.8
+anthropic>=0.70   # only for the optional review assistant

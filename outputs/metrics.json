@@ -1,0 +1,112 @@
+{
+  "rules": {
+    "payments": 797,
+    "auto_match_rate": 0.4605,
+    "auto_match_rate_by_value": 0.5128,
+    "auto_precision": 1.0,
+    "misapplications": 0,
+    "review_rate": 0.0,
+    "exception_or_manual_rate": 0.5395,
+    "est_hours_saved_per_1000_lines": 30.7
+  },
+  "rules_plus": {
+    "payments": 797,
+    "auto_match_rate": 0.6161,
+    "auto_match_rate_by_value": 0.6586,
+    "auto_precision": 1.0,
+    "misapplications": 0,
+    "review_rate": 0.0,
+    "exception_or_manual_rate": 0.3839,
+    "est_hours_saved_per_1000_lines": 41.1
+  },
+  "ml_only": {
+    "payments": 797,
+    "auto_match_rate": 0.6399,
+    "auto_match_rate_by_value": 0.6842,
+    "auto_precision": 1.0,
+    "misapplications": 0,
+    "review_rate": 0.2196,
+    "exception_or_manual_rate": 0.1405,
+    "est_hours_saved_per_1000_lines": 42.4
+  },
+  "ml": {
+    "payments": 797,
+    "auto_match_rate": 0.6437,
+    "auto_match_rate_by_value": 0.6938,
+    "auto_precision": 1.0,
+    "misapplications": 0,
+    "review_rate": 0.2158,
+    "exception_or_manual_rate": 0.1405,
+    "est_hours_saved_per_1000_lines": 42.5
+  },
+  "rules_plus_validation_precision": 0.998,
+  "review_queue": {
+    "items": 172,
+    "top1_suggestion_correct": 0.787,
+    "top3_contains_correct": 0.8639
+  },
+  "by_scenario_ml": {
+    "bank_charges": {
+      "auto_applied": 1.0,
+      "exception": 0.0,
+      "review": 0.0
+    },
+    "dispute_short_pay": {
+      "auto_applied": 0.0,
+      "exception": 0.174,
+      "review": 0.826
+    },
+    "duplicate_payment": {
+      "auto_applied": 0.0,
+      "exception": 0.889,
+      "review": 0.111
+    },
+    "early_discount": {
+      "auto_applied": 1.0,
+      "exception": 0.0,
+      "review": 0.0
+    },
+    "exact_single": {
+      "auto_applied": 1.0,
+      "exception": 0.0,
+      "review": 0.0
+    },
+    "multi_invoice": {
+      "auto_applied": 0.731,
+      "exception": 0.093,
+      "review": 0.176
+    },
+    "no_reference": {
+      "auto_applied": 0.155,
+      "exception": 0.216,
+      "review": 0.629
+    },
+    "partial_payment": {
+      "auto_applied": 0.0,
+      "exception": 0.029,
+      "review": 0.971
+    },
+    "typo_reference": {
+      "auto_applied": 0.493,
+      "exception": 0.164,
+      "review": 0.343
+    },
+    "unidentified": {
+      "auto_applied": 0.0,
+      "exception": 1.0,
+      "review": 0.0
+    },
+    "wrong_reference": {
+      "auto_applied": 0.0,
+      "exception": 0.391,
+      "review": 0.609
+    }
+  },
+  "threshold": 0.97,
+  "assumptions": {
+    "minutes_manual": 4.0,
+    "minutes_review": 1.5,
+    "minutes_exception": 8.0,
+    "target_precision": 0.995
+  }
+}

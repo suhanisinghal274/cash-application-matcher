@@ -1,0 +1,327 @@
+customer_id,customer_name,currency,payment_terms_days,country
+C0001,Tanjong Electronics Inc,USD,60,SG
+C0002,Orchid Media Sdn Bhd,JPY,30,AU
+C0003,Equator Retail Sdn Bhd,AUD,30,SG
+C0004,Orchid Trading Inc,SGD,30,SG
+C0005,Orchid Digital Inc,SGD,30,HK
+C0006,Equator Telecom Pty Ltd,JPY,60,JP
+C0007,Equator Trading Pte Ltd,SGD,30,SG
+C0008,Lotus Media Pty Ltd,AUD,45,MY
+C0009,Straits Digital Pte Ltd,AUD,60,AU
+C0010,"Lotus Media Co., Ltd",USD,30,SG
+C0011,"Equator Solutions Co., Ltd",SGD,30,AU
+C0012,"Meridian Digital Co., Ltd",SGD,30,IN
+C0013,Harbour Solutions Pty Ltd,SGD,45,JP
+C0014,Lotus Trading LLC,USD,45,MY
+C0015,Equator Mobile Ltd,USD,45,SG
+C0016,Kestrel Networks LLC,USD,30,SG
+C0017,Equator Education Sdn Bhd,INR,45,AU
+C0018,Marina Mobile Ltd,AUD,60,SG
+C0019,Meridian Digital Inc,USD,30,HK
+C0020,"Summit Retail Co., Ltd",INR,30,HK
+C0021,Lotus Solutions LLC,SGD,45,AU
+C0022,Granite Systems Sdn Bhd,SGD,45,IN
+C0023,Vertex Telecom LLC,USD,30,AU
+C0024,"Jade Networks Co., Ltd",SGD,30,SG
+C0025,Marina Networks Ltd,SGD,60,IN
+C0026,Cobalt Media Inc,USD,45,JP
+C0027,Coral Enterprise Ltd,USD,30,MY
+C0028,Raffles Electronics Sdn Bhd,INR,30,MY
+C0029,Harbour Distribution LLC,USD,45,SG
+C0030,Marina Distribution Inc,USD,45,HK
+C0031,Jade Telecom Pty Ltd,USD,45,MY
+C0032,Lotus Education Pty Ltd,SGD,45,HK
+C0033,"Lotus Education Co., Ltd",SGD,45,AU
+C0034,Cobalt Trading Pty Ltd,SGD,30,SG
+C0035,Kestrel Electronics Pty Ltd,USD,60,SG
+C0036,Lumen Mobile LLC,SGD,60,SG
+C0037,Pinnacle Education Pte Ltd,SGD,30,MY
+C0038,Lotus Systems Sdn Bhd,SGD,60,AU
+C0039,Straits Networks LLC,AUD,60,IN
+C0040,"Aurora Enterprise Co., Ltd",SGD,30,MY
+C0041,Cobalt Logistics Sdn Bhd,SGD,45,MY
+C0042,Coral Trading Pte Ltd,JPY,45,JP
+C0043,Coral Retail Pty Ltd,USD,30,SG
+C0044,Vertex Electronics Pte Ltd,AUD,45,IN
+C0045,Harbour Telecom Pte Ltd,USD,60,SG
+C0046,Lotus Telecom Ltd,AUD,60,SG
+C0047,Orchid Media Pty Ltd,SGD,60,MY
+C0048,Straits Enterprise Ltd,USD,45,IN
+C0049,Raffles Mobile Pte Ltd,USD,30,HK
+C0050,Jade Mobile Inc,JPY,45,AU
+C0051,Orchid Electronics Pte Ltd,SGD,60,AU
+C0052,Marina Education Inc,USD,60,SG
+C0053,Monsoon Retail Pty Ltd,SGD,60,AU
+C0054,Straits Networks Sdn Bhd,SGD,30,HK
+C0055,"Monsoon Education Co., Ltd",SGD,30,JP
+C0056,Pinnacle Digital Ltd,SGD,30,AU
+C0057,Nimbus Digital Sdn Bhd,AUD,60,AU
+C0058,Aurora Distribution Sdn Bhd,SGD,30,HK
+C0059,Nimbus Media Inc,INR,60,HK
+C0060,Nimbus Distribution Sdn Bhd,USD,45,AU
+C0061,Marina Retail Pte Ltd,USD,45,MY
+C0062,"Pinnacle Distribution Co., Ltd",USD,60,AU
+C0063,"Vertex Logistics Co., Ltd",USD,45,AU
+C0064,Orchid Distribution Pte Ltd,SGD,30,MY
+C0065,Banyan Systems Pty Ltd,USD,45,IN
+C0066,Halcyon Media Pte Ltd,SGD,45,JP
+C0067,"Raffles Logistics Co., Ltd",USD,30,HK
+C0068,Cobalt Telecom Inc,SGD,60,HK
+C0069,Banyan Mobile Pty Ltd,INR,45,HK
+C0070,Aurora Systems Pte Ltd,SGD,60,MY
+C0071,"Vertex Trading Co., Ltd",USD,30,JP
+C0072,Lumen Electronics Sdn Bhd,SGD,45,HK
+C0073,Aurora Electronics Sdn Bhd,JPY,60,MY
+C0074,Cobalt Systems Pty Ltd,USD,60,IN
+C0075,Straits Retail Pte Ltd,SGD,60,JP
+C0076,Straits Trading LLC,AUD,30,HK
+C0077,Banyan Retail Ltd,INR,30,AU
+C0078,Monsoon Distribution LLC,INR,60,AU
+C0079,Pinnacle Digital Inc,USD,30,SG
+C0080,Marina Systems Inc,SGD,60,IN
+C0081,Monsoon Trading LLC,SGD,60,SG
+C0082,Lotus Electronics Sdn Bhd,INR,60,SG
+C0083,Vertex Logistics Pty Ltd,USD,60,SG
+C0084,Straits Electronics Pty Ltd,SGD,45,IN
+C0085,Marina Telecom Sdn Bhd,JPY,30,AU
+C0086,Cobalt Digital Sdn Bhd,USD,60,MY
+C0087,Meridian Digital Pte Ltd,USD,30,SG
+C0088,Pinnacle Retail LLC,SGD,30,IN
+C0089,Vertex Digital Pte Ltd,USD,30,MY
+C0090,Tanjong Solutions Sdn Bhd,SGD,60,IN
+C0091,Banyan Networks Ltd,SGD,45,IN
+C0092,Lotus Logistics Inc,JPY,60,SG
+C0093,Granite Digital Ltd,USD,60,SG
+C0094,Vertex Electronics Inc,USD,30,MY
+C0095,Vertex Systems Pte Ltd,SGD,60,SG
+C0096,Summit Telecom Pty Ltd,AUD,60,AU
+C0097,Meridian Logistics Pty Ltd,SGD,60,JP
+C0098,Pinnacle Electronics Inc,SGD,30,JP
+C0099,Meridian Trading Inc,SGD,30,JP
+C0100,"Nimbus Electronics Co., Ltd",SGD,45,IN
+C0101,Coral Systems Inc,INR,30,AU
+C0102,"Tanjong Telecom Co., Ltd",USD,45,SG
+C0103,Tanjong Digital Inc,USD,45,JP
+C0104,Lumen Trading Ltd,USD,60,IN
+C0105,Sapphire Digital Pte Ltd,JPY,30,HK
+C0106,Nimbus Telecom Pte Ltd,SGD,45,AU
+C0107,Harbour Logistics Pty Ltd,USD,45,HK
+C0108,Straits Media Inc,USD,60,HK
+C0109,Pinnacle Trading Pty Ltd,SGD,60,IN
+C0110,"Equator Mobile Co., Ltd",USD,45,SG
+C0111,Granite Electronics Inc,AUD,30,AU
+C0112,Lumen Enterprise Pte Ltd,INR,45,SG
+C0113,Halcyon Media Pty Ltd,SGD,30,AU
+C0114,Meridian Mobile Pte Ltd,INR,45,IN
+C0115,Summit Education Sdn Bhd,SGD,30,SG
+C0116,Monsoon Networks Pty Ltd,AUD,30,SG
+C0117,Pinnacle Retail Pty Ltd,AUD,30,AU
+C0118,Aurora Education Sdn Bhd,SGD,30,AU
+C0119,"Vertex Digital Co., Ltd",USD,30,AU
+C0120,Raffles Logistics Pte Ltd,AUD,45,SG
+C0121,"Lumen Retail Co., Ltd",SGD,60,IN
+C0122,Banyan Digital Inc,USD,30,MY
+C0123,Meridian Enterprise LLC,AUD,60,MY
+C0124,Cobalt Mobile Sdn Bhd,USD,45,IN
+C0125,Sapphire Networks Pty Ltd,AUD,30,AU
+C0126,"Banyan Media Co., Ltd",SGD,60,JP
+C0127,Straits Trading Ltd,SGD,30,HK
+C0128,Aurora Networks Ltd,SGD,45,SG
+C0129,"Harbour Telecom Co., Ltd",SGD,45,HK
+C0130,Monsoon Enterprise Ltd,SGD,60,SG
+C0131,Granite Education Pte Ltd,INR,45,SG
+C0132,Kestrel Education Inc,USD,30,AU
+C0133,Raffles Systems Sdn Bhd,SGD,45,SG
+C0134,Harbour Education Pty Ltd,SGD,45,SG
+C0135,Lumen Systems Inc,INR,30,MY
+C0136,"Pinnacle Digital Co., Ltd",USD,30,SG
+C0137,Monsoon Logistics Pte Ltd,INR,30,AU
+C0138,Orchid Electronics Inc,USD,60,SG
+C0139,Coral Retail Ltd,USD,45,JP
+C0140,Nimbus Telecom Sdn Bhd,JPY,60,HK
+C0141,"Straits Enterprise Co., Ltd",AUD,60,MY
+C0142,Tanjong Networks Inc,USD,30,AU
+C0143,"Marina Solutions Co., Ltd",USD,30,SG
+C0144,"Granite Digital Co., Ltd",JPY,45,JP
+C0145,Granite Logistics Sdn Bhd,USD,30,IN
+C0146,Monsoon Solutions LLC,INR,30,HK
+C0147,Cobalt Solutions LLC,SGD,60,JP
+C0148,Granite Enterprise Pty Ltd,USD,30,SG
+C0149,"Harbour Electronics Co., Ltd",USD,45,SG
+C0150,Coral Media Inc,INR,60,SG
+C0151,"Aurora Retail Co., Ltd",SGD,60,JP
+C0152,Nimbus Mobile Ltd,AUD,30,MY
+C0153,Orchid Networks Sdn Bhd,USD,60,SG
+C0154,Cobalt Digital Pte Ltd,AUD,60,JP
+C0155,Jade Education LLC,USD,30,HK
+C0156,"Banyan Distribution Co., Ltd",INR,60,MY
+C0157,Jade Media Inc,SGD,30,MY
+C0158,Cobalt Education LLC,SGD,30,IN
+C0159,Aurora Enterprise Pty Ltd,SGD,30,IN
+C0160,Straits Systems Ltd,SGD,60,JP
+C0161,Granite Education Sdn Bhd,SGD,60,SG
+C0162,Lumen Mobile Pte Ltd,INR,45,AU
+C0163,"Cobalt Telecom Co., Ltd",AUD,30,JP
+C0164,"Jade Education Co., Ltd",SGD,60,AU
+C0165,Vertex Mobile Inc,USD,30,IN
+C0166,Banyan Education Pte Ltd,USD,45,SG
+C0167,Sapphire Mobile Pte Ltd,USD,60,MY
+C0168,Banyan Telecom Sdn Bhd,USD,30,SG
+C0169,Marina Digital Ltd,SGD,45,SG
+C0170,"Halcyon Media Co., Ltd",INR,60,AU
+C0171,Meridian Networks Ltd,USD,30,MY
+C0172,Jade Trading Pte Ltd,USD,30,SG
+C0173,Jade Enterprise Inc,USD,45,AU
+C0174,Marina Electronics Inc,SGD,45,MY
+C0175,Tanjong Telecom LLC,SGD,45,SG
+C0176,Tanjong Logistics Ltd,USD,45,SG
+C0177,Banyan Networks Pte Ltd,AUD,60,AU
+C0178,Pinnacle Systems Pte Ltd,AUD,45,MY
+C0179,Equator Telecom Ltd,AUD,45,HK
+C0180,Pinnacle Media Pte Ltd,SGD,45,SG
+C0181,"Harbour Media Co., Ltd",INR,45,JP
+C0182,Straits Distribution Ltd,AUD,45,IN
+C0183,Tanjong Distribution LLC,JPY,45,HK
+C0184,Summit Retail LLC,USD,60,MY
+C0185,Lotus Digital Pty Ltd,INR,60,SG
+C0186,Harbour Networks Inc,SGD,45,IN
+C0187,Straits Enterprise LLC,SGD,45,MY
+C0188,Harbour Digital Pty Ltd,SGD,30,MY
+C0189,Summit Systems Ltd,SGD,45,AU
+C0190,"Marina Networks Co., Ltd",SGD,45,MY
+C0191,Aurora Distribution Ltd,SGD,45,IN
+C0192,Cobalt Trading Pte Ltd,USD,30,JP
+C0193,Kestrel Telecom Pty Ltd,SGD,60,HK
+C0194,Jade Digital Pty Ltd,USD,45,AU
+C0195,Vertex Trading Pty Ltd,SGD,60,SG
+C0196,Nimbus Telecom Pty Ltd,USD,45,IN
+C0197,Orchid Systems Pty Ltd,SGD,45,AU
+C0198,Equator Distribution Pte Ltd,SGD,60,HK
+C0199,Summit Trading Inc,INR,60,IN
+C0200,Banyan Trading Ltd,USD,45,HK
+C0201,Harbour Mobile Ltd,AUD,60,AU
+C0202,Straits Enterprise Sdn Bhd,USD,60,JP
+C0203,Banyan Telecom Ltd,USD,30,MY
+C0204,Coral Enterprise Inc,SGD,45,AU
+C0205,Lumen Electronics Pte Ltd,USD,45,JP
+C0206,Jade Solutions Inc,SGD,30,SG
+C0207,Coral Media Sdn Bhd,AUD,45,MY
+C0208,Nimbus Logistics Pte Ltd,INR,30,SG
+C0209,"Straits Digital Co., Ltd",JPY,30,HK
+C0210,Vertex Telecom Sdn Bhd,SGD,30,SG
+C0211,Straits Distribution Sdn Bhd,SGD,30,JP
+C0212,Granite Education Pty Ltd,SGD,60,AU
+C0213,Monsoon Enterprise Inc,SGD,60,HK
+C0214,Meridian Telecom Pte Ltd,USD,45,IN
+C0215,Equator Distribution Inc,AUD,45,SG
+C0216,Halcyon Retail Pte Ltd,SGD,60,AU
+C0217,Vertex Education Ltd,JPY,60,HK
+C0218,Nimbus Mobile Sdn Bhd,AUD,30,IN
+C0219,Nimbus Retail Inc,SGD,60,JP
+C0220,Sapphire Retail Pte Ltd,AUD,30,MY
+C0221,Cobalt Enterprise Inc,JPY,30,AU
+C0222,Nimbus Enterprise Inc,SGD,45,SG
+C0223,"Jade Retail Co., Ltd",USD,45,JP
+C0224,"Summit Systems Co., Ltd",USD,45,SG
+C0225,Lumen Logistics Ltd,USD,60,HK
+C0226,Monsoon Telecom Pty Ltd,SGD,45,SG
+C0227,Sapphire Logistics LLC,USD,30,SG
+C0228,Vertex Distribution Ltd,USD,45,SG
+C0229,Halcyon Mobile Sdn Bhd,AUD,30,SG
+C0230,"Jade Trading Co., Ltd",AUD,30,IN
+C0231,Straits Trading Pte Ltd,SGD,30,SG
+C0232,Halcyon Electronics Inc,AUD,30,JP
+C0233,Harbour Electronics Inc,JPY,45,JP
+C0234,Tanjong Networks Pte Ltd,JPY,30,SG
+C0235,Tanjong Distribution Pty Ltd,SGD,60,IN
+C0236,Marina Mobile Pte Ltd,SGD,45,JP
+C0237,Marina Trading LLC,USD,45,AU
+C0238,Lumen Telecom Ltd,SGD,30,AU
+C0239,Summit Telecom Sdn Bhd,USD,30,MY
+C0240,Raffles Logistics LLC,INR,45,HK
+C0241,Summit Telecom Pte Ltd,SGD,60,MY
+C0242,Banyan Systems Sdn Bhd,SGD,45,SG
+C0243,"Tanjong Systems Co., Ltd",USD,45,SG
+C0244,Aurora Trading Pty Ltd,USD,60,HK
+C0245,Coral Retail Inc,SGD,30,MY
+C0246,Orchid Logistics Pte Ltd,SGD,45,SG
+C0247,Tanjong Systems Ltd,SGD,45,IN
+C0248,"Harbour Education Co., Ltd",USD,60,JP
+C0249,Tanjong Education Ltd,AUD,30,JP
+C0250,"Halcyon Logistics Co., Ltd",SGD,30,SG
+C0251,Nimbus Telecom Inc,SGD,60,MY
+C0252,Coral Logistics Ltd,USD,45,HK
+C0253,Jade Electronics Inc,SGD,30,SG
+C0254,Marina Education LLC,SGD,60,HK
+C0255,Straits Solutions Pty Ltd,SGD,45,HK
+C0256,Tanjong Mobile Ltd,USD,60,SG
+C0257,Monsoon Distribution Inc,SGD,30,SG
+C0258,"Summit Telecom Co., Ltd",AUD,30,MY
+C0259,Lotus Digital Ltd,USD,30,MY
+C0260,Meridian Telecom Ltd,SGD,60,SG
+C0261,Banyan Telecom Inc,SGD,45,JP
+C0262,Vertex Electronics Pty Ltd,AUD,30,MY
+C0263,"Vertex Solutions Co., Ltd",SGD,30,JP
+C0264,Lotus Media LLC,SGD,60,HK
+C0265,Meridian Logistics LLC,SGD,45,AU
+C0266,Pinnacle Solutions Ltd,SGD,45,AU
+C0267,Marina Education Pty Ltd,INR,45,SG
+C0268,Kestrel Distribution Pty Ltd,SGD,30,AU
+C0269,Equator Distribution Ltd,SGD,30,MY
+C0270,Pinnacle Distribution Sdn Bhd,AUD,60,SG
+C0271,Aurora Logistics Pte Ltd,USD,60,MY
+C0272,Jade Media Pty Ltd,SGD,45,AU
+C0273,Meridian Retail Pty Ltd,USD,60,HK
+C0274,Raffles Digital LLC,JPY,30,MY
+C0275,Halcyon Education LLC,SGD,60,SG
+C0276,Meridian Enterprise Sdn Bhd,AUD,60,IN
+C0277,Raffles Distribution Pte Ltd,SGD,45,AU
+C0278,Straits Retail Pty Ltd,AUD,45,SG
+C0279,"Halcyon Networks Co., Ltd",AUD,30,HK
+C0280,Lumen Media Ltd,AUD,45,JP
+C0281,Sapphire Telecom Pty Ltd,USD,30,HK
+C0282,Jade Digital Inc,SGD,30,MY
+C0283,Meridian Logistics Inc,SGD,60,IN
+C0284,Orchid Enterprise Pty Ltd,USD,45,JP
+C0285,Pinnacle Trading Ltd,AUD,60,AU
+C0286,Summit Retail Ltd,SGD,60,IN
+C0287,Raffles Trading Inc,SGD,30,HK
+C0288,Raffles Enterprise Pty Ltd,USD,45,JP
+C0289,Coral Distribution Pte Ltd,AUD,45,SG
+C0290,Summit Telecom LLC,JPY,30,MY
+C0291,Equator Systems Inc,SGD,30,SG
+C0292,Lumen Retail Sdn Bhd,SGD,30,JP
+C0293,Coral Telecom Sdn Bhd,AUD,60,AU
+C0294,Marina Digital Pty Ltd,USD,30,AU
+C0295,Sapphire Electronics Sdn Bhd,AUD,30,SG
+C0296,Banyan Education Pty Ltd,INR,30,MY
+C0297,Tanjong Retail Sdn Bhd,INR,60,MY
+C0298,Granite Media Pty Ltd,AUD,60,HK
+C0299,Nimbus Solutions Inc,AUD,60,HK
+C0300,Banyan Media Inc,SGD,30,IN
+C0301,Lumen Enterprise Pty Ltd,USD,60,IN
+C0302,Granite Systems Inc,SGD,30,IN
+C0303,Lumen Electronics LLC,AUD,45,AU
+C0304,Pinnacle Solutions Sdn Bhd,AUD,45,SG
+C0305,Monsoon Trading Pte Ltd,AUD,30,MY
+C0306,"Orchid Systems Co., Ltd",USD,45,SG
+C0307,Summit Retail Inc,SGD,60,SG
+C0308,Orchid Distribution Pty Ltd,USD,60,AU
+C0309,Banyan Retail Pte Ltd,SGD,60,MY
+C0310,"Meridian Trading Co., Ltd",AUD,30,SG
+C0311,Raffles Enterprise LLC,USD,45,AU
+C0312,Summit Retail Pte Ltd,SGD,30,SG
+C0313,Banyan Education Inc,USD,30,IN
+C0314,Marina Retail Sdn Bhd,AUD,30,AU
+C0315,Banyan Trading Pte Ltd,SGD,45,MY
+C0316,Jade Digital Ltd,AUD,60,MY
+C0317,Jade Media Sdn Bhd,INR,30,MY
+C0318,Halcyon Retail LLC,SGD,45,AU
+C0319,Cobalt Education Sdn Bhd,SGD,45,AU
+C0320,Nimbus Solutions Ltd,AUD,45,SG
+C0321,Aurora Networks Pty Ltd,INR,30,IN
+C0322,Nimbus Mobile Pty Ltd,SGD,60,MY
+C0323,Summit Systems LLC,AUD,45,IN
+C0324,Halcyon Mobile Pty Ltd,AUD,45,SG
+C0325,Lumen Logistics Pte Ltd,INR,60,MY
+C0326,Lotus Logistics Sdn Bhd,SGD,60,SG

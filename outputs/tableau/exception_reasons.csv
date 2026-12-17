@@ -1,0 +1,9 @@
+reason,decision,bank_lines,value_sgd
+match below auto-apply confidence,review,350,3694963.67
+no confident candidate (unapplied cash),exception,327,1160355.03
+partial payment or dispute: needs a person,review,296,1073573.15
+remittance quotes an invoice that is not in this match,review,214,1152721.63
+no candidate invoices found (unapplied cash),exception,154,738166.81
+invoice already applied in this run,review,21,155241.86
+currency mismatch,review,1,1260.67
+unexplained short payment,review,1,2600.75

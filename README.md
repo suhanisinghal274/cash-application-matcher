@@ -1,0 +1,138 @@
+# Cash Application Matcher
+
+**Matching incoming bank payments to open invoices, automatically where it's safe, and with a person where it isn't.**
+
+On 800 held-out payment lines of synthetic order-to-cash data:
+
+| | Exact-reference rule | + typo repair, customer ID, fee tolerance | ML scoring + controls | **Final: ML, or rule and ML agree** |
+|---|---|---|---|---|
+| Lines auto-applied | 46.1% | 61.6% | 64.0% | **64.4%** |
+| Value auto-applied | 51.3% | 65.9% | 68.4% | **69.4%** |
+| Precision of auto-applications | 100.00% | 100.00% | 100.00% | **100.00%** |
+| Wrong auto-applications | 0 | 0 | 0 | **0** |
+| Sent to review (with suggestions) | – | – | 22.0% | 21.6% |
+| Left for full manual work | 53.9% | 38.4% | 14.1% | 14.1% |
+| Analyst hours saved per 1,000 lines* | 30.7 | 41.1 | 42.4 | **42.5** |
+
+Zero wrong postings in 513 held-out automatic applications doesn't prove the error rate is zero. By the
+"rule of three", it puts a 95% upper bound of about 3/513 on it, so read the precision as **at least ~99.42%**.
+The final engine applies the deterministic rule's pick only when the model also scores it at least 0.5, and anything else
+only above the model threshold. Compared with the exact-reference rule, it leaves 14.1% of lines for full
+manual work instead of 53.9%, and gives a reviewer a ranked suggestion for most of the rest.
+
+\*Assumes 4 minutes to apply a line by hand, 1.5 minutes to approve a suggested match, 8 minutes to research an exception. Change them in `cashapp/evaluate.py`.
+
+In the review queue, the engine's top suggestion is correct 78.7% of the time,
+and the right match is in its top three 86.4% of the time.
+
+![Dashboard](docs/dashboard.png)
+
+## The business problem
+
+A finance shared-service centre receives thousands of customer payments a month. Each one has to be
+matched to the invoices it pays so they can be cleared from accounts receivable. The hard part is the
+remittance information:
+
+- one payment covers several invoices, and one of the numbers is missing;
+- the invoice number is mistyped, or a purchase-order number looks like an invoice number;
+- the customer deducts a bank fee or a 2% early-payment discount;
+- the payer name on the bank statement is cut off, or is a sister company;
+- the same amount recurs every month, so amount alone is ambiguous;
+- the customer pays an invoice that was already paid.
+
+Unapplied cash overstates receivables and DSO, delays collections and slows the month-end close.
+A **wrong** application is worse: it corrupts a customer's balance and can trigger wrong dunning letters.
+So the design goal is **precision first, then coverage**.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Bank statement line] --> B[Identify customer<br/>fuzzy payer-name match]
+    A --> C[Read references<br/>regex + typo repair]
+    B --> D[Generate candidates<br/>referenced invoices<br/>single amount match<br/>invoice combinations]
+    C --> D
+    D --> E[ML scorer<br/>gradient boosting on<br/>25 match features]
+    E --> F{Controls pass AND<br/>score ≥ threshold, or<br/>rule and model agree?}
+    F -- yes --> G[Auto-apply<br/>audit trail logged]
+    F -- no, candidate exists --> H[Review queue<br/>top-3 suggestions<br/>+ Claude explanation]
+    F -- no candidate --> I[Exception<br/>unapplied cash]
+    H --> J[Analyst approves]
+```
+
+1. **Customer identification.** Bank payer names are normalised (legal suffixes, "TRF FR", truncation) and fuzzy-matched to the customer master.
+2. **Reference extraction.** Invoice numbers in any format (`INV-2026-101234`, `inv 2026-101234`, `#101234`), plus repair of one mistyped or swapped digit when only one real invoice fits.
+3. **Candidate matches.** Referenced invoices; referenced invoices plus the one the customer forgot to quote; single open invoices with a matching amount; combinations of up to five open invoices that sum to the payment.
+4. **Scoring.** A gradient-boosted classifier, trained on past reconciled payments, scores each candidate on 25 features: reference evidence, amount difference, fee or discount pattern, customer-name similarity, ambiguity, currency, invoice status.
+5. **Controls (fixed rules, not model output).** Auto-apply only if every invoice is still open, currencies match, all invoices belong to one customer, the remittance cites no other invoice, there is no partial-payment or dispute wording, and any difference is an exact match, a bank fee ≤ 50, or the 2% discount.
+6. **Threshold set by precision.** Auto-apply when the model score clears a threshold, or when the deterministic reference rule and the model pick the same invoices (model score ≥ 0.5). On a validation split, the lowest threshold that keeps auto-application precision ≥ 99.5% is chosen (0.97).
+7. **Review assistant (optional, Claude).** For each review item, Claude reads the remittance and the candidates and returns a recommended match, a deduction reason code, an action and a two-sentence explanation. Code checks that the recommended candidate exists. **Claude never posts anything. A person approves.**
+
+## Controls and audit trail
+
+| Risk | Control |
+|---|---|
+| Applying cash to the wrong invoice | Precision-based threshold; ambiguous items go to review |
+| Paying an already-settled invoice twice | Settled-invoice check sends it to exception as a possible duplicate |
+| Writing off too much | Fee tolerance (≤ 50) and discount rate (2%) are fixed policy in code |
+| Disputes and partial payments | Always held for a person, whatever the score |
+| AI making things up | Claude only chooses among engine candidates; ids are validated; it can't post |
+| Confidential data | Synthetic data only. Real use would need the company's approved AI environment |
+
+Every decision in `outputs/match_results.csv` records the invoices, score, decision and reason.
+
+## Finance reporting (SQL)
+
+`sql/queries.sql` runs on the SQLite database built from the run and exports Tableau-ready CSVs to `outputs/tableau/`:
+
+- KPI summary by decision (lines and SGD value)
+- Daily cash received: auto-applied vs in review vs unapplied
+- Unapplied cash ageing
+- Exception reasons (the improvement backlog)
+- Auto-match rate by customer (who to ask for better remittance advice)
+- Deductions taken (bank fees, discounts)
+- AR ageing after the run, and DSO
+
+## Context: why this matters at Apple's scale
+
+`analysis/apple_working_capital.py` pulls Apple's public 10-K data from SEC and computes working-capital days.
+In FY2026 Apple's cash conversion cycle was about **−67 days** (DSO ≈ 33, DIO ≈ 22, DPO ≈ 122). Each day of DSO
+is roughly **USD 1.3 bn** of cash, so accurate, fast cash application matters at this scale.
+
+## Run it
+
+```powershell
+pip install -r requirements.txt
+python -m cashapp.generate_data      # synthetic customers, invoices, bank lines, ground truth
+python -m cashapp.evaluate           # train, choose threshold, score three layers  (~5 min)
+python -m cashapp.build_db           # SQLite + finance queries + Tableau extracts
+streamlit run app/streamlit_app.py   # dashboard
+```
+
+Optional Claude review assistant (`ant auth login`, or set `ANTHROPIC_API_KEY`):
+
+```powershell
+python -m cashapp.review_assistant --dry-run     # see the exact prompt, no API call
+python -m cashapp.review_assistant --limit 60    # run on 60 held-out review items
+```
+
+## Limits, stated honestly
+
+- **Synthetic data.** Scenario mix and messiness are my assumptions. Real remittances also arrive as PDFs, emails and lockbox files.
+- **Single batch.** Real cash application runs daily against a changing open-items list, with customer-specific learning over time.
+- **Time savings are estimates** from stated handling times, not measurements.
+- **The next steps** would be: shadow mode alongside a real team, customer-specific alias and deduction learning, reading remittance PDFs, and duplicate-payment detection across days.
+
+## Repository
+
+```
+cashapp/generate_data.py     synthetic order-to-cash data with ground truth
+cashapp/matcher.py           customer ID, reference repair, candidates, features, controls
+cashapp/evaluate.py          training, precision-based threshold, layer comparison, outputs
+cashapp/review_assistant.py  optional Claude reviewer's assistant
+cashapp/build_db.py          SQLite load and Tableau exports
+sql/queries.sql              finance reporting queries
+app/streamlit_app.py         dashboard
+analysis/                    Apple working capital from SEC 10-K data
+docs/finance-ops-primer.md   O2C / P2P / R2R notes, metrics, controls
+```

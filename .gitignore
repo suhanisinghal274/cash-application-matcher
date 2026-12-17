@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+outputs/cashapp.db
+outputs/proposals_scored.csv
+analysis/output/companyfacts.json
+.venv/
+.env
+
+# Personal application material: keep local, not public
+career/
+ACTION_GUIDE*.md
+outputs/*_log.txt
