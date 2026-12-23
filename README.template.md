@@ -2,6 +2,8 @@
 
 **Matching incoming bank payments to open invoices, automatically where it's safe, and with a person where it isn't.**
 
+> **Also here:** a one-page memo, [Apple's cash cycle barely moved in FY2026. Its component stock grew fivefold.](analysis/apple-inventory-memo/README.md)
+
 On {{ml.payments}} held-out payment lines of synthetic order-to-cash data:
 
 | | Exact-reference rule | + typo repair, customer ID, fee tolerance | ML scoring + controls | **Final: ML, or rule and ML agree** |
@@ -207,5 +209,6 @@ sql/queries.sql              finance reporting queries
 app/streamlit_app.py         dashboard
 tests/                       discount-control tests
 analysis/                    Apple working capital from SEC 10-K data
+analysis/apple-inventory-memo/  memo on the FY2026 inventory build, with data and script
 docs/finance-ops-primer.md   O2C / P2P / R2R notes, metrics, controls
 ```
