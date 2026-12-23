@@ -88,23 +88,40 @@ ORDER BY bank_lines DESC
 LIMIT 20;
 
 -- name: deductions_taken
--- Short-payments written off or coded on auto-applied lines (bank fees, early-pay discounts).
+-- Short-payments on auto-applied lines, using the engine's own deduction type.
 WITH lines AS (
-  SELECT m.payment_id, m.amount, m.currency, m.amount_sgd, SUM(i.amount) AS invoice_total
+  SELECT m.payment_id, m.deduction_type, m.amount, m.amount_sgd, SUM(i.amount) AS invoice_total
   FROM match_results m, json_each(m.invoices) j
   JOIN invoices i ON i.invoice_no = j.value
   WHERE m.decision = 'auto_applied'
   GROUP BY m.payment_id
 )
-SELECT CASE
-         WHEN ABS(invoice_total - amount) < 0.01 THEN 'none'
-         WHEN invoice_total - amount <= 50       THEN 'bank_charges'
-         ELSE 'early_payment_discount'
-       END                                   AS deduction_type,
+SELECT deduction_type,
        COUNT(*)                              AS bank_lines,
        ROUND(SUM((invoice_total - amount) * amount_sgd / amount), 2) AS deduction_sgd
 FROM lines
 GROUP BY deduction_type;
+
+-- name: unearned_discounts
+-- Discounts taken outside the window and held for a person: how late, and how much revenue is at stake.
+WITH lines AS (
+  SELECT m.payment_id, m.value_date, m.amount, m.amount_sgd,
+         SUM(i.amount) AS invoice_total, MIN(i.invoice_date) AS invoice_date, MAX(i.due_date) AS due_date
+  FROM match_results m, json_each(m.invoices) j
+  JOIN invoices i ON i.invoice_no = j.value
+  WHERE m.deduction_type = 'unearned_discount' AND m.decision = 'review'
+  GROUP BY m.payment_id
+)
+SELECT CASE
+         WHEN value_date < invoice_date THEN 'dated before invoice'
+         WHEN value_date <= due_date    THEN 'after window, before due date'
+         ELSE 'after due date'
+       END                                   AS timing,
+       COUNT(*)                              AS bank_lines,
+       ROUND(SUM((invoice_total - amount) * amount_sgd / amount), 2) AS discount_sgd
+FROM lines
+GROUP BY timing
+ORDER BY bank_lines DESC;
 
 -- name: ar_ageing_after_run
 -- Open receivables after this run's auto-applications, aged by due date.

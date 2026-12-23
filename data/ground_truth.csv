@@ -35,7 +35,7 @@ P00033,bank_charges,"[""INV-2026-105306""]",C0237,bank_charges,apply
 P00034,duplicate_payment,[],C0232,none,review
 P00035,bank_charges,"[""INV-2026-102074""]",C0017,bank_charges,apply
 P00036,bank_charges,"[""INV-2026-105224""]",C0152,bank_charges,apply
-P00037,early_discount,"[""INV-2026-100012""]",C0180,early_payment_discount,apply
+P00037,early_discount,"[""INV-2026-100012""]",C0180,early_payment_discount,review
 P00038,exact_single,"[""INV-2026-104157""]",C0085,none,apply
 P00039,partial_payment,"[""INV-2026-105571""]",C0168,partial_payment,review
 P00040,bank_charges,"[""INV-2026-101793""]",C0176,bank_charges,apply
@@ -77,7 +77,7 @@ P00075,multi_invoice,"[""INV-2026-103787"", ""INV-2026-104292"", ""INV-2026-1043
 P00076,multi_invoice,"[""INV-2026-104524"", ""INV-2026-104548"", ""INV-2026-105243""]",C0040,none,apply
 P00077,typo_reference,"[""INV-2026-101799""]",C0245,none,apply
 P00078,exact_single,"[""INV-2026-100085""]",C0167,none,apply
-P00079,early_discount,"[""INV-2026-102968""]",C0013,early_payment_discount,apply
+P00079,early_discount,"[""INV-2026-102968""]",C0013,early_payment_discount,review
 P00080,dispute_short_pay,"[""INV-2026-105577""]",C0001,dispute,review
 P00081,exact_single,"[""INV-2026-103854""]",C0202,none,apply
 P00082,typo_reference,"[""INV-2026-105689""]",C0143,none,apply
@@ -104,10 +104,10 @@ P00102,multi_invoice,"[""INV-2026-100364"", ""INV-2026-100861"", ""INV-2026-1009
 P00103,exact_single,"[""INV-2026-101339""]",C0044,none,apply
 P00104,unidentified,"[""INV-2026-106225""]",C0039,none,review
 P00105,bank_charges,"[""INV-2026-103160""]",C0135,bank_charges,apply
-P00106,early_discount,"[""INV-2026-106856""]",C0034,early_payment_discount,apply
+P00106,early_discount,"[""INV-2026-106856""]",C0034,early_payment_discount,review
 P00107,multi_invoice,"[""INV-2026-100693"", ""INV-2026-102421"", ""INV-2026-104973"", ""INV-2026-105119""]",C0213,none,apply
 P00108,exact_single,"[""INV-2026-102427""]",C0010,none,apply
-P00109,early_discount,"[""INV-2026-100474""]",C0050,early_payment_discount,apply
+P00109,early_discount,"[""INV-2026-100474""]",C0050,early_payment_discount,review
 P00110,wrong_reference,"[""INV-2026-106687""]",C0236,none,review
 P00111,no_reference,"[""INV-2026-104935""]",C0294,none,apply
 P00112,multi_invoice,"[""INV-2026-104369"", ""INV-2026-105484"", ""INV-2026-106501""]",C0065,none,apply
@@ -171,7 +171,7 @@ P00169,bank_charges,"[""INV-2026-102287""]",C0223,bank_charges,apply
 P00170,no_reference,"[""INV-2026-102985""]",C0292,none,apply
 P00171,no_reference,"[""INV-2026-104876""]",C0112,none,apply
 P00172,multi_invoice,"[""INV-2026-101418"", ""INV-2026-101534"", ""INV-2026-106679""]",C0094,none,apply
-P00173,early_discount,"[""INV-2026-101865""]",C0074,early_payment_discount,apply
+P00173,early_discount,"[""INV-2026-101865""]",C0074,early_payment_discount,review
 P00174,exact_single,"[""INV-2026-104588""]",C0096,none,apply
 P00175,typo_reference,"[""INV-2026-102291""]",C0309,none,apply
 P00176,exact_single,"[""INV-2026-103841""]",C0076,none,apply
@@ -185,7 +185,7 @@ P00183,bank_charges,"[""INV-2026-102379""]",C0177,bank_charges,apply
 P00184,exact_single,"[""INV-2026-106647""]",C0071,none,apply
 P00185,exact_single,"[""INV-2026-104213""]",C0251,none,apply
 P00186,multi_invoice,"[""INV-2026-104697"", ""INV-2026-106609""]",C0188,none,apply
-P00187,early_discount,"[""INV-2026-105753""]",C0317,early_payment_discount,apply
+P00187,early_discount,"[""INV-2026-105753""]",C0317,early_payment_discount,review
 P00188,typo_reference,"[""INV-2026-102313""]",C0204,none,apply
 P00189,exact_single,"[""INV-2026-102346""]",C0150,none,apply
 P00190,unidentified,"[""INV-2026-101566""]",C0040,none,review
@@ -193,7 +193,7 @@ P00191,wrong_reference,"[""INV-2026-101571""]",C0118,none,review
 P00192,partial_payment,"[""INV-2026-102668""]",C0056,partial_payment,review
 P00193,no_reference,"[""INV-2026-100684""]",C0100,none,apply
 P00194,exact_single,"[""INV-2026-100301""]",C0093,none,apply
-P00195,early_discount,"[""INV-2026-100612""]",C0065,early_payment_discount,apply
+P00195,early_discount,"[""INV-2026-100612""]",C0065,early_payment_discount,review
 P00196,exact_single,"[""INV-2026-100096""]",C0088,none,apply
 P00197,duplicate_payment,[],C0138,none,review
 P00198,exact_single,"[""INV-2026-104742""]",C0103,none,apply
@@ -233,7 +233,7 @@ P00231,no_reference,"[""INV-2026-105737""]",C0247,none,apply
 P00232,exact_single,"[""INV-2026-101028""]",C0308,none,apply
 P00233,typo_reference,"[""INV-2026-103313""]",C0195,none,apply
 P00234,partial_payment,"[""INV-2026-101384""]",C0287,partial_payment,review
-P00235,early_discount,"[""INV-2026-102868""]",C0149,early_payment_discount,apply
+P00235,early_discount,"[""INV-2026-102868""]",C0149,early_payment_discount,review
 P00236,dispute_short_pay,"[""INV-2026-103126""]",C0192,dispute,review
 P00237,exact_single,"[""INV-2026-102910""]",C0316,none,apply
 P00238,exact_single,"[""INV-2026-102749""]",C0129,none,apply
@@ -289,8 +289,8 @@ P00287,bank_charges,"[""INV-2026-104778""]",C0277,bank_charges,apply
 P00288,exact_single,"[""INV-2026-105788""]",C0098,none,apply
 P00289,wrong_reference,"[""INV-2026-100065""]",C0258,none,review
 P00290,exact_single,"[""INV-2026-103492""]",C0231,none,apply
-P00291,early_discount,"[""INV-2026-106550""]",C0096,early_payment_discount,apply
-P00292,early_discount,"[""INV-2026-102760""]",C0129,early_payment_discount,apply
+P00291,early_discount,"[""INV-2026-106550""]",C0096,early_payment_discount,review
+P00292,early_discount,"[""INV-2026-102760""]",C0129,early_payment_discount,review
 P00293,wrong_reference,"[""INV-2026-103802""]",C0101,none,review
 P00294,wrong_reference,"[""INV-2026-103531""]",C0144,none,review
 P00295,typo_reference,"[""INV-2026-102870""]",C0208,none,apply
@@ -403,18 +403,18 @@ P00401,exact_single,"[""INV-2026-101831""]",C0221,none,apply
 P00402,duplicate_payment,[],C0197,none,review
 P00403,exact_single,"[""INV-2026-106332""]",C0187,none,apply
 P00404,exact_single,"[""INV-2026-102904""]",C0311,none,apply
-P00405,early_discount,"[""INV-2026-100587""]",C0057,early_payment_discount,apply
+P00405,early_discount,"[""INV-2026-100587""]",C0057,early_payment_discount,review
 P00406,bank_charges,"[""INV-2026-105005""]",C0144,bank_charges,apply
 P00407,no_reference,"[""INV-2026-104802""]",C0259,none,apply
 P00408,exact_single,"[""INV-2026-102863""]",C0063,none,apply
 P00409,no_reference,"[""INV-2026-102214""]",C0070,none,apply
 P00410,exact_single,"[""INV-2026-104379""]",C0104,none,apply
-P00411,early_discount,"[""INV-2026-100537""]",C0026,early_payment_discount,apply
+P00411,early_discount,"[""INV-2026-100537""]",C0026,early_payment_discount,review
 P00412,exact_single,"[""INV-2026-103406""]",C0038,none,apply
 P00413,no_reference,"[""INV-2026-105779""]",C0227,none,apply
 P00414,exact_single,"[""INV-2026-104700""]",C0028,none,apply
 P00415,multi_invoice,"[""INV-2026-100642"", ""INV-2026-101444"", ""INV-2026-101744"", ""INV-2026-102896"", ""INV-2026-105698""]",C0182,none,apply
-P00416,early_discount,"[""INV-2026-104172""]",C0234,early_payment_discount,apply
+P00416,early_discount,"[""INV-2026-104172""]",C0234,early_payment_discount,review
 P00417,no_reference,"[""INV-2026-102689""]",C0321,none,apply
 P00418,multi_invoice,"[""INV-2026-100318"", ""INV-2026-103436"", ""INV-2026-104529"", ""INV-2026-106712""]",C0142,none,apply
 P00419,multi_invoice,"[""INV-2026-100995"", ""INV-2026-101861"", ""INV-2026-102983"", ""INV-2026-104091"", ""INV-2026-106758""]",C0218,none,apply
@@ -430,8 +430,8 @@ P00428,exact_single,"[""INV-2026-101838""]",C0056,none,apply
 P00429,exact_single,"[""INV-2026-101510""]",C0194,none,apply
 P00430,dispute_short_pay,"[""INV-2026-105051""]",C0307,dispute,review
 P00431,exact_single,"[""INV-2026-100249""]",C0090,none,apply
-P00432,early_discount,"[""INV-2026-105661""]",C0036,early_payment_discount,apply
-P00433,early_discount,"[""INV-2026-102180""]",C0168,early_payment_discount,apply
+P00432,early_discount,"[""INV-2026-105661""]",C0036,early_payment_discount,review
+P00433,early_discount,"[""INV-2026-102180""]",C0168,early_payment_discount,review
 P00434,bank_charges,"[""INV-2026-106982""]",C0079,bank_charges,apply
 P00435,bank_charges,"[""INV-2026-100314""]",C0127,bank_charges,apply
 P00436,multi_invoice,"[""INV-2026-101907"", ""INV-2026-102249"", ""INV-2026-102815"", ""INV-2026-106594""]",C0296,none,apply
@@ -485,7 +485,7 @@ P00483,multi_invoice,"[""INV-2026-101529"", ""INV-2026-102586"", ""INV-2026-1041
 P00484,no_reference,"[""INV-2026-106492""]",C0207,none,apply
 P00485,exact_single,"[""INV-2026-104293""]",C0147,none,apply
 P00486,unidentified,"[""INV-2026-102124""]",C0075,none,review
-P00487,early_discount,"[""INV-2026-100637""]",C0139,early_payment_discount,apply
+P00487,early_discount,"[""INV-2026-100637""]",C0139,early_payment_discount,review
 P00488,bank_charges,"[""INV-2026-106589""]",C0073,bank_charges,apply
 P00489,multi_invoice,"[""INV-2026-102345"", ""INV-2026-105962""]",C0114,none,apply
 P00490,dispute_short_pay,"[""INV-2026-100768""]",C0198,dispute,review
@@ -511,7 +511,7 @@ P00509,exact_single,"[""INV-2026-101107""]",C0121,none,apply
 P00510,exact_single,"[""INV-2026-101817""]",C0178,none,apply
 P00511,exact_single,"[""INV-2026-101765""]",C0021,none,apply
 P00512,exact_single,"[""INV-2026-105597""]",C0119,none,apply
-P00513,early_discount,"[""INV-2026-102864""]",C0082,early_payment_discount,apply
+P00513,early_discount,"[""INV-2026-102864""]",C0082,early_payment_discount,review
 P00514,exact_single,"[""INV-2026-104356""]",C0118,none,apply
 P00515,multi_invoice,"[""INV-2026-103269"", ""INV-2026-105120""]",C0072,none,apply
 P00516,no_reference,"[""INV-2026-104454""]",C0028,none,apply
@@ -565,13 +565,13 @@ P00563,bank_charges,"[""INV-2026-106104""]",C0157,bank_charges,apply
 P00564,no_reference,"[""INV-2026-101745""]",C0263,none,apply
 P00565,multi_invoice,"[""INV-2026-100454"", ""INV-2026-106742""]",C0200,none,apply
 P00566,multi_invoice,"[""INV-2026-100696"", ""INV-2026-101506"", ""INV-2026-102034"", ""INV-2026-102857""]",C0176,none,apply
-P00567,early_discount,"[""INV-2026-102773""]",C0161,early_payment_discount,apply
+P00567,early_discount,"[""INV-2026-102773""]",C0161,early_payment_discount,review
 P00568,exact_single,"[""INV-2026-104567""]",C0059,none,apply
 P00569,no_reference,"[""INV-2026-106254""]",C0001,none,apply
 P00570,no_reference,"[""INV-2026-103733""]",C0090,none,apply
 P00571,exact_single,"[""INV-2026-105596""]",C0229,none,apply
 P00572,no_reference,"[""INV-2026-106474""]",C0134,none,apply
-P00573,early_discount,"[""INV-2026-102566""]",C0021,early_payment_discount,apply
+P00573,early_discount,"[""INV-2026-102566""]",C0021,early_payment_discount,review
 P00574,exact_single,"[""INV-2026-105387""]",C0075,none,apply
 P00575,no_reference,"[""INV-2026-106996""]",C0281,none,apply
 P00576,exact_single,"[""INV-2026-104971""]",C0229,none,apply
@@ -625,7 +625,7 @@ P00623,no_reference,"[""INV-2026-104967""]",C0191,none,apply
 P00624,exact_single,"[""INV-2026-105457""]",C0324,none,apply
 P00625,exact_single,"[""INV-2026-100999""]",C0007,none,apply
 P00626,exact_single,"[""INV-2026-103163""]",C0191,none,apply
-P00627,early_discount,"[""INV-2026-106775""]",C0075,early_payment_discount,apply
+P00627,early_discount,"[""INV-2026-106775""]",C0075,early_payment_discount,review
 P00628,exact_single,"[""INV-2026-101177""]",C0300,none,apply
 P00629,exact_single,"[""INV-2026-100216""]",C0239,none,apply
 P00630,exact_single,"[""INV-2026-105686""]",C0135,none,apply
@@ -635,7 +635,7 @@ P00633,typo_reference,"[""INV-2026-103496""]",C0051,none,apply
 P00634,unidentified,"[""INV-2026-103016""]",C0304,none,review
 P00635,multi_invoice,"[""INV-2026-101261"", ""INV-2026-101306"", ""INV-2026-101847"", ""INV-2026-105927""]",C0061,none,apply
 P00636,typo_reference,"[""INV-2026-101275""]",C0279,none,apply
-P00637,early_discount,"[""INV-2026-106927""]",C0001,early_payment_discount,apply
+P00637,early_discount,"[""INV-2026-106927""]",C0001,early_payment_discount,review
 P00638,exact_single,"[""INV-2026-100694""]",C0079,none,apply
 P00639,exact_single,"[""INV-2026-103679""]",C0312,none,apply
 P00640,typo_reference,"[""INV-2026-102816""]",C0280,none,apply
@@ -656,7 +656,7 @@ P00654,no_reference,"[""INV-2026-105939""]",C0245,none,apply
 P00655,multi_invoice,"[""INV-2026-100190"", ""INV-2026-104852"", ""INV-2026-106074""]",C0286,none,apply
 P00656,no_reference,"[""INV-2026-105132""]",C0137,none,apply
 P00657,duplicate_payment,[],C0051,none,review
-P00658,early_discount,"[""INV-2026-104591""]",C0158,early_payment_discount,apply
+P00658,early_discount,"[""INV-2026-104591""]",C0158,early_payment_discount,review
 P00659,exact_single,"[""INV-2026-100258""]",C0287,none,apply
 P00660,exact_single,"[""INV-2026-105790""]",C0017,none,apply
 P00661,exact_single,"[""INV-2026-101015""]",C0175,none,apply
@@ -671,7 +671,7 @@ P00669,partial_payment,"[""INV-2026-102377""]",C0284,partial_payment,review
 P00670,multi_invoice,"[""INV-2026-101424"", ""INV-2026-104278"", ""INV-2026-105532""]",C0083,none,apply
 P00671,exact_single,"[""INV-2026-103247""]",C0045,none,apply
 P00672,bank_charges,"[""INV-2026-100277""]",C0042,bank_charges,apply
-P00673,early_discount,"[""INV-2026-101408""]",C0275,early_payment_discount,apply
+P00673,early_discount,"[""INV-2026-101408""]",C0275,early_payment_discount,review
 P00674,typo_reference,"[""INV-2026-104437""]",C0288,none,apply
 P00675,multi_invoice,"[""INV-2026-104625"", ""INV-2026-106115"", ""INV-2026-106155""]",C0084,none,apply
 P00676,multi_invoice,"[""INV-2026-100485"", ""INV-2026-103050"", ""INV-2026-104912"", ""INV-2026-106662""]",C0045,none,apply
@@ -728,7 +728,7 @@ P00726,unidentified,"[""INV-2026-104084""]",C0245,none,review
 P00727,no_reference,"[""INV-2026-106385""]",C0322,none,apply
 P00728,typo_reference,"[""INV-2026-106652""]",C0089,none,apply
 P00729,exact_single,"[""INV-2026-102204""]",C0038,none,apply
-P00730,early_discount,"[""INV-2026-104534""]",C0203,early_payment_discount,apply
+P00730,early_discount,"[""INV-2026-104534""]",C0203,early_payment_discount,review
 P00731,multi_invoice,"[""INV-2026-100788"", ""INV-2026-101241"", ""INV-2026-104087"", ""INV-2026-104821""]",C0126,none,apply
 P00732,wrong_reference,"[""INV-2026-100480""]",C0130,none,review
 P00733,exact_single,"[""INV-2026-104659""]",C0219,none,apply
@@ -741,11 +741,11 @@ P00739,exact_single,"[""INV-2026-102198""]",C0120,none,apply
 P00740,bank_charges,"[""INV-2026-102791""]",C0278,bank_charges,apply
 P00741,exact_single,"[""INV-2026-102889""]",C0234,none,apply
 P00742,multi_invoice,"[""INV-2026-103727"", ""INV-2026-104572"", ""INV-2026-105142"", ""INV-2026-106142"", ""INV-2026-106310""]",C0275,none,apply
-P00743,early_discount,"[""INV-2026-102522""]",C0084,early_payment_discount,apply
-P00744,early_discount,"[""INV-2026-104925""]",C0302,early_payment_discount,apply
+P00743,early_discount,"[""INV-2026-102522""]",C0084,early_payment_discount,review
+P00744,early_discount,"[""INV-2026-104925""]",C0302,early_payment_discount,review
 P00745,bank_charges,"[""INV-2026-103915""]",C0199,bank_charges,apply
 P00746,partial_payment,"[""INV-2026-101130""]",C0115,partial_payment,review
-P00747,early_discount,"[""INV-2026-102230""]",C0026,early_payment_discount,apply
+P00747,early_discount,"[""INV-2026-102230""]",C0026,early_payment_discount,review
 P00748,no_reference,"[""INV-2026-103672""]",C0185,none,apply
 P00749,bank_charges,"[""INV-2026-103967""]",C0172,bank_charges,apply
 P00750,exact_single,"[""INV-2026-101935""]",C0275,none,apply
@@ -765,7 +765,7 @@ P00763,exact_single,"[""INV-2026-106943""]",C0132,none,apply
 P00764,exact_single,"[""INV-2026-100679""]",C0037,none,apply
 P00765,partial_payment,"[""INV-2026-106146""]",C0127,partial_payment,review
 P00766,multi_invoice,"[""INV-2026-101158"", ""INV-2026-103012"", ""INV-2026-106177""]",C0083,none,apply
-P00767,early_discount,"[""INV-2026-102824""]",C0198,early_payment_discount,apply
+P00767,early_discount,"[""INV-2026-102824""]",C0198,early_payment_discount,review
 P00768,typo_reference,"[""INV-2026-103503""]",C0306,none,apply
 P00769,no_reference,"[""INV-2026-104869""]",C0115,none,apply
 P00770,exact_single,"[""INV-2026-105099""]",C0122,none,apply
@@ -778,9 +778,9 @@ P00776,partial_payment,"[""INV-2026-106540""]",C0047,partial_payment,review
 P00777,typo_reference,"[""INV-2026-105765""]",C0293,none,apply
 P00778,multi_invoice,"[""INV-2026-101500"", ""INV-2026-104347"", ""INV-2026-104556"", ""INV-2026-106382"", ""INV-2026-106397""]",C0199,none,apply
 P00779,bank_charges,"[""INV-2026-106572""]",C0276,bank_charges,apply
-P00780,early_discount,"[""INV-2026-103206""]",C0149,early_payment_discount,apply
+P00780,early_discount,"[""INV-2026-103206""]",C0149,early_payment_discount,review
 P00781,unidentified,"[""INV-2026-102158""]",C0054,none,review
-P00782,early_discount,"[""INV-2026-100559""]",C0251,early_payment_discount,apply
+P00782,early_discount,"[""INV-2026-100559""]",C0251,early_payment_discount,review
 P00783,typo_reference,"[""INV-2026-104284""]",C0255,none,apply
 P00784,bank_charges,"[""INV-2026-106735""]",C0271,bank_charges,apply
 P00785,exact_single,"[""INV-2026-102339""]",C0322,none,apply
@@ -844,7 +844,7 @@ P00842,multi_invoice,"[""INV-2026-100218"", ""INV-2026-104279"", ""INV-2026-1052
 P00843,exact_single,"[""INV-2026-106871""]",C0318,none,apply
 P00844,exact_single,"[""INV-2026-106137""]",C0030,none,apply
 P00845,exact_single,"[""INV-2026-102727""]",C0199,none,apply
-P00846,early_discount,"[""INV-2026-103767""]",C0187,early_payment_discount,apply
+P00846,early_discount,"[""INV-2026-103767""]",C0187,early_payment_discount,review
 P00847,no_reference,"[""INV-2026-103422""]",C0314,none,apply
 P00848,exact_single,"[""INV-2026-106987""]",C0237,none,apply
 P00849,dispute_short_pay,"[""INV-2026-105754""]",C0298,dispute,review
@@ -857,14 +857,14 @@ P00855,duplicate_payment,[],C0232,none,review
 P00856,multi_invoice,"[""INV-2026-100806"", ""INV-2026-105089""]",C0310,none,apply
 P00857,exact_single,"[""INV-2026-101736""]",C0044,none,apply
 P00858,exact_single,"[""INV-2026-101200""]",C0193,none,apply
-P00859,early_discount,"[""INV-2026-102228""]",C0211,early_payment_discount,apply
+P00859,early_discount,"[""INV-2026-102228""]",C0211,early_payment_discount,review
 P00860,exact_single,"[""INV-2026-102132""]",C0318,none,apply
 P00861,wrong_reference,"[""INV-2026-101136""]",C0073,none,review
 P00862,exact_single,"[""INV-2026-102454""]",C0163,none,apply
-P00863,early_discount,"[""INV-2026-105245""]",C0019,early_payment_discount,apply
+P00863,early_discount,"[""INV-2026-105245""]",C0019,early_payment_discount,review
 P00864,multi_invoice,"[""INV-2026-101058"", ""INV-2026-102487"", ""INV-2026-102873"", ""INV-2026-104094"", ""INV-2026-106952""]",C0009,none,apply
 P00865,partial_payment,"[""INV-2026-106368""]",C0118,partial_payment,review
-P00866,early_discount,"[""INV-2026-101020""]",C0022,early_payment_discount,apply
+P00866,early_discount,"[""INV-2026-101020""]",C0022,early_payment_discount,review
 P00867,exact_single,"[""INV-2026-104476""]",C0288,none,apply
 P00868,partial_payment,"[""INV-2026-101397""]",C0138,partial_payment,review
 P00869,exact_single,"[""INV-2026-102539""]",C0314,none,apply
@@ -879,7 +879,7 @@ P00877,exact_single,"[""INV-2026-104106""]",C0221,none,apply
 P00878,exact_single,"[""INV-2026-101157""]",C0268,none,apply
 P00879,exact_single,"[""INV-2026-101639""]",C0115,none,apply
 P00880,exact_single,"[""INV-2026-105680""]",C0001,none,apply
-P00881,early_discount,"[""INV-2026-101401""]",C0118,early_payment_discount,apply
+P00881,early_discount,"[""INV-2026-101401""]",C0118,early_payment_discount,review
 P00882,early_discount,"[""INV-2026-106249""]",C0154,early_payment_discount,apply
 P00883,multi_invoice,"[""INV-2026-100986"", ""INV-2026-102496"", ""INV-2026-102969"", ""INV-2026-103141"", ""INV-2026-104039""]",C0032,none,apply
 P00884,exact_single,"[""INV-2026-101667""]",C0072,none,apply
@@ -887,10 +887,10 @@ P00885,duplicate_payment,[],C0138,none,review
 P00886,unidentified,"[""INV-2026-105205""]",C0169,none,review
 P00887,typo_reference,"[""INV-2026-100207""]",C0058,none,apply
 P00888,multi_invoice,"[""INV-2026-100856"", ""INV-2026-103075""]",C0143,none,apply
-P00889,early_discount,"[""INV-2026-100761""]",C0203,early_payment_discount,apply
+P00889,early_discount,"[""INV-2026-100761""]",C0203,early_payment_discount,review
 P00890,partial_payment,"[""INV-2026-101284""]",C0060,partial_payment,review
 P00891,bank_charges,"[""INV-2026-102253""]",C0021,bank_charges,apply
-P00892,early_discount,"[""INV-2026-100050""]",C0099,early_payment_discount,apply
+P00892,early_discount,"[""INV-2026-100050""]",C0099,early_payment_discount,review
 P00893,exact_single,"[""INV-2026-100627""]",C0272,none,apply
 P00894,no_reference,"[""INV-2026-106722""]",C0168,none,apply
 P00895,wrong_reference,"[""INV-2026-103753""]",C0304,none,review
@@ -916,7 +916,7 @@ P00914,typo_reference,"[""INV-2026-106056""]",C0024,none,apply
 P00915,unidentified,"[""INV-2026-103308""]",C0065,none,review
 P00916,exact_single,"[""INV-2026-103712""]",C0106,none,apply
 P00917,partial_payment,"[""INV-2026-101723""]",C0037,partial_payment,review
-P00918,early_discount,"[""INV-2026-102860""]",C0225,early_payment_discount,apply
+P00918,early_discount,"[""INV-2026-102860""]",C0225,early_payment_discount,review
 P00919,exact_single,"[""INV-2026-104853""]",C0266,none,apply
 P00920,typo_reference,"[""INV-2026-102207""]",C0114,none,apply
 P00921,typo_reference,"[""INV-2026-105253""]",C0248,none,apply
@@ -956,7 +956,7 @@ P00954,exact_single,"[""INV-2026-102614""]",C0055,none,apply
 P00955,no_reference,"[""INV-2026-103555""]",C0025,none,apply
 P00956,multi_invoice,"[""INV-2026-100462"", ""INV-2026-100913"", ""INV-2026-102442"", ""INV-2026-106264""]",C0179,none,apply
 P00957,typo_reference,"[""INV-2026-101975""]",C0076,none,apply
-P00958,early_discount,"[""INV-2026-101752""]",C0249,early_payment_discount,apply
+P00958,early_discount,"[""INV-2026-101752""]",C0249,early_payment_discount,review
 P00959,multi_invoice,"[""INV-2026-102569"", ""INV-2026-104066"", ""INV-2026-104395"", ""INV-2026-104467"", ""INV-2026-105854""]",C0174,none,apply
 P00960,partial_payment,"[""INV-2026-102200""]",C0106,partial_payment,review
 P00961,duplicate_payment,[],C0138,none,review
@@ -970,7 +970,7 @@ P00968,typo_reference,"[""INV-2026-104507""]",C0247,none,apply
 P00969,exact_single,"[""INV-2026-100781""]",C0301,none,apply
 P00970,unidentified,"[""INV-2026-104608""]",C0161,none,review
 P00971,no_reference,"[""INV-2026-101702""]",C0217,none,apply
-P00972,early_discount,"[""INV-2026-106845""]",C0134,early_payment_discount,apply
+P00972,early_discount,"[""INV-2026-106845""]",C0134,early_payment_discount,review
 P00973,exact_single,"[""INV-2026-105622""]",C0104,none,apply
 P00974,wrong_reference,"[""INV-2026-106105""]",C0269,none,review
 P00975,multi_invoice,"[""INV-2026-101078"", ""INV-2026-102080"", ""INV-2026-104283"", ""INV-2026-105354""]",C0016,none,apply
@@ -1022,8 +1022,8 @@ P01020,partial_payment,"[""INV-2026-100616""]",C0321,partial_payment,review
 P01021,partial_payment,"[""INV-2026-100498""]",C0241,partial_payment,review
 P01022,exact_single,"[""INV-2026-106500""]",C0103,none,apply
 P01023,exact_single,"[""INV-2026-105672""]",C0020,none,apply
-P01024,early_discount,"[""INV-2026-104492""]",C0048,early_payment_discount,apply
-P01025,early_discount,"[""INV-2026-102262""]",C0148,early_payment_discount,apply
+P01024,early_discount,"[""INV-2026-104492""]",C0048,early_payment_discount,review
+P01025,early_discount,"[""INV-2026-102262""]",C0148,early_payment_discount,review
 P01026,typo_reference,"[""INV-2026-106071""]",C0323,none,apply
 P01027,unidentified,"[""INV-2026-101390""]",C0140,none,review
 P01028,partial_payment,"[""INV-2026-102147""]",C0291,partial_payment,review
@@ -1042,8 +1042,8 @@ P01040,exact_single,"[""INV-2026-105746""]",C0144,none,apply
 P01041,exact_single,"[""INV-2026-101363""]",C0162,none,apply
 P01042,no_reference,"[""INV-2026-105961""]",C0118,none,apply
 P01043,exact_single,"[""INV-2026-100698""]",C0039,none,apply
-P01044,early_discount,"[""INV-2026-106176""]",C0071,early_payment_discount,apply
-P01045,early_discount,"[""INV-2026-104671""]",C0266,early_payment_discount,apply
+P01044,early_discount,"[""INV-2026-106176""]",C0071,early_payment_discount,review
+P01045,early_discount,"[""INV-2026-104671""]",C0266,early_payment_discount,review
 P01046,exact_single,"[""INV-2026-105777""]",C0219,none,apply
 P01047,exact_single,"[""INV-2026-100232""]",C0301,none,apply
 P01048,multi_invoice,"[""INV-2026-100850"", ""INV-2026-101086"", ""INV-2026-101635"", ""INV-2026-103092"", ""INV-2026-103874""]",C0003,none,apply
@@ -1057,7 +1057,7 @@ P01055,exact_single,"[""INV-2026-105138""]",C0173,none,apply
 P01056,wrong_reference,"[""INV-2026-100503""]",C0222,none,review
 P01057,exact_single,"[""INV-2026-100261""]",C0299,none,apply
 P01058,bank_charges,"[""INV-2026-102009""]",C0152,bank_charges,apply
-P01059,early_discount,"[""INV-2026-104145""]",C0021,early_payment_discount,apply
+P01059,early_discount,"[""INV-2026-104145""]",C0021,early_payment_discount,review
 P01060,partial_payment,"[""INV-2026-103579""]",C0099,partial_payment,review
 P01061,exact_single,"[""INV-2026-106626""]",C0281,none,apply
 P01062,exact_single,"[""INV-2026-105979""]",C0098,none,apply
@@ -1095,7 +1095,7 @@ P01093,exact_single,"[""INV-2026-103415""]",C0083,none,apply
 P01094,bank_charges,"[""INV-2026-103019""]",C0185,bank_charges,apply
 P01095,exact_single,"[""INV-2026-104703""]",C0096,none,apply
 P01096,no_reference,"[""INV-2026-101499""]",C0318,none,apply
-P01097,early_discount,"[""INV-2026-106374""]",C0081,early_payment_discount,apply
+P01097,early_discount,"[""INV-2026-106374""]",C0081,early_payment_discount,review
 P01098,unidentified,"[""INV-2026-100294""]",C0039,none,review
 P01099,exact_single,"[""INV-2026-103822""]",C0242,none,apply
 P01100,exact_single,"[""INV-2026-101465""]",C0123,none,apply
@@ -1134,7 +1134,7 @@ P01132,bank_charges,"[""INV-2026-100511""]",C0161,bank_charges,apply
 P01133,no_reference,"[""INV-2026-104915""]",C0285,none,apply
 P01134,typo_reference,"[""INV-2026-105539""]",C0155,none,apply
 P01135,multi_invoice,"[""INV-2026-101698"", ""INV-2026-102921"", ""INV-2026-104784"", ""INV-2026-106701"", ""INV-2026-106703""]",C0319,none,apply
-P01136,early_discount,"[""INV-2026-105801""]",C0097,early_payment_discount,apply
+P01136,early_discount,"[""INV-2026-105801""]",C0097,early_payment_discount,review
 P01137,exact_single,"[""INV-2026-106630""]",C0148,none,apply
 P01138,exact_single,"[""INV-2026-104355""]",C0200,none,apply
 P01139,typo_reference,"[""INV-2026-102965""]",C0099,none,apply
@@ -1151,13 +1151,13 @@ P01149,exact_single,"[""INV-2026-101413""]",C0275,none,apply
 P01150,exact_single,"[""INV-2026-100566""]",C0091,none,apply
 P01151,dispute_short_pay,"[""INV-2026-101693""]",C0194,dispute,review
 P01152,exact_single,"[""INV-2026-105814""]",C0281,none,apply
-P01153,early_discount,"[""INV-2026-104259""]",C0069,early_payment_discount,apply
+P01153,early_discount,"[""INV-2026-104259""]",C0069,early_payment_discount,review
 P01154,early_discount,"[""INV-2026-103715""]",C0089,early_payment_discount,apply
 P01155,exact_single,"[""INV-2026-105150""]",C0193,none,apply
 P01156,typo_reference,"[""INV-2026-104316""]",C0231,none,apply
 P01157,dispute_short_pay,"[""INV-2026-103108""]",C0290,dispute,review
 P01158,duplicate_payment,[],C0084,none,review
-P01159,early_discount,"[""INV-2026-104144""]",C0107,early_payment_discount,apply
+P01159,early_discount,"[""INV-2026-104144""]",C0107,early_payment_discount,review
 P01160,no_reference,"[""INV-2026-101249""]",C0079,none,apply
 P01161,duplicate_payment,[],C0138,none,review
 P01162,multi_invoice,"[""INV-2026-102715"", ""INV-2026-102805"", ""INV-2026-104090"", ""INV-2026-106829""]",C0188,none,apply
@@ -1207,7 +1207,7 @@ P01205,partial_payment,"[""INV-2026-106537""]",C0315,partial_payment,review
 P01206,multi_invoice,"[""INV-2026-103071"", ""INV-2026-103859"", ""INV-2026-103906"", ""INV-2026-105372"", ""INV-2026-106478""]",C0133,none,apply
 P01207,wrong_reference,"[""INV-2026-106298""]",C0066,none,review
 P01208,partial_payment,"[""INV-2026-106008""]",C0162,partial_payment,review
-P01209,early_discount,"[""INV-2026-103807""]",C0308,early_payment_discount,apply
+P01209,early_discount,"[""INV-2026-103807""]",C0308,early_payment_discount,review
 P01210,no_reference,"[""INV-2026-103585""]",C0036,none,apply
 P01211,bank_charges,"[""INV-2026-106592""]",C0036,bank_charges,apply
 P01212,multi_invoice,"[""INV-2026-100872"", ""INV-2026-103563"", ""INV-2026-104823"", ""INV-2026-104946"", ""INV-2026-106949""]",C0276,none,apply
@@ -1222,7 +1222,7 @@ P01220,exact_single,"[""INV-2026-104436""]",C0194,none,apply
 P01221,unidentified,"[""INV-2026-102881""]",C0096,none,review
 P01222,exact_single,"[""INV-2026-102690""]",C0117,none,apply
 P01223,no_reference,"[""INV-2026-103434""]",C0174,none,apply
-P01224,early_discount,"[""INV-2026-104416""]",C0217,early_payment_discount,apply
+P01224,early_discount,"[""INV-2026-104416""]",C0217,early_payment_discount,review
 P01225,exact_single,"[""INV-2026-100704""]",C0290,none,apply
 P01226,exact_single,"[""INV-2026-100425""]",C0188,none,apply
 P01227,exact_single,"[""INV-2026-101833""]",C0229,none,apply
@@ -1278,7 +1278,7 @@ P01276,exact_single,"[""INV-2026-106218""]",C0295,none,apply
 P01277,exact_single,"[""INV-2026-100641""]",C0167,none,apply
 P01278,dispute_short_pay,"[""INV-2026-106483""]",C0098,dispute,review
 P01279,multi_invoice,"[""INV-2026-100778"", ""INV-2026-101924"", ""INV-2026-104017"", ""INV-2026-106773""]",C0236,none,apply
-P01280,early_discount,"[""INV-2026-100791""]",C0016,early_payment_discount,apply
+P01280,early_discount,"[""INV-2026-100791""]",C0016,early_payment_discount,review
 P01281,multi_invoice,"[""INV-2026-105796"", ""INV-2026-106003""]",C0037,none,apply
 P01282,typo_reference,"[""INV-2026-101892""]",C0188,none,apply
 P01283,multi_invoice,"[""INV-2026-102106"", ""INV-2026-103237"", ""INV-2026-103646"", ""INV-2026-105389"", ""INV-2026-106882""]",C0014,none,apply
@@ -1302,8 +1302,8 @@ P01300,duplicate_payment,[],C0197,none,review
 P01301,exact_single,"[""INV-2026-100727""]",C0014,none,apply
 P01302,exact_single,"[""INV-2026-102823""]",C0134,none,apply
 P01303,exact_single,"[""INV-2026-104180""]",C0107,none,apply
-P01304,early_discount,"[""INV-2026-103014""]",C0188,early_payment_discount,apply
-P01305,early_discount,"[""INV-2026-102714""]",C0167,early_payment_discount,apply
+P01304,early_discount,"[""INV-2026-103014""]",C0188,early_payment_discount,review
+P01305,early_discount,"[""INV-2026-102714""]",C0167,early_payment_discount,review
 P01306,exact_single,"[""INV-2026-101560""]",C0101,none,apply
 P01307,exact_single,"[""INV-2026-105719""]",C0077,none,apply
 P01308,multi_invoice,"[""INV-2026-101276"", ""INV-2026-106708""]",C0074,none,apply
@@ -1313,14 +1313,14 @@ P01311,exact_single,"[""INV-2026-106860""]",C0128,none,apply
 P01312,exact_single,"[""INV-2026-104353""]",C0209,none,apply
 P01313,multi_invoice,"[""INV-2026-100081"", ""INV-2026-100929"", ""INV-2026-104351"", ""INV-2026-104434"", ""INV-2026-105681""]",C0224,none,apply
 P01314,no_reference,"[""INV-2026-104605""]",C0186,none,apply
-P01315,early_discount,"[""INV-2026-105227""]",C0010,early_payment_discount,apply
+P01315,early_discount,"[""INV-2026-105227""]",C0010,early_payment_discount,review
 P01316,bank_charges,"[""INV-2026-100492""]",C0288,bank_charges,apply
 P01317,exact_single,"[""INV-2026-101741""]",C0196,none,apply
 P01318,exact_single,"[""INV-2026-101428""]",C0144,none,apply
 P01319,multi_invoice,"[""INV-2026-104046"", ""INV-2026-106604""]",C0312,none,apply
 P01320,partial_payment,"[""INV-2026-102222""]",C0097,partial_payment,review
 P01321,partial_payment,"[""INV-2026-105587""]",C0052,partial_payment,review
-P01322,early_discount,"[""INV-2026-103296""]",C0008,early_payment_discount,apply
+P01322,early_discount,"[""INV-2026-103296""]",C0008,early_payment_discount,review
 P01323,exact_single,"[""INV-2026-102035""]",C0261,none,apply
 P01324,no_reference,"[""INV-2026-105555""]",C0069,none,apply
 P01325,exact_single,"[""INV-2026-106010""]",C0155,none,apply
@@ -1335,12 +1335,12 @@ P01333,multi_invoice,"[""INV-2026-100366"", ""INV-2026-106344""]",C0317,none,app
 P01334,exact_single,"[""INV-2026-105716""]",C0105,none,apply
 P01335,exact_single,"[""INV-2026-104520""]",C0090,none,apply
 P01336,exact_single,"[""INV-2026-101273""]",C0113,none,apply
-P01337,early_discount,"[""INV-2026-104182""]",C0188,early_payment_discount,apply
+P01337,early_discount,"[""INV-2026-104182""]",C0188,early_payment_discount,review
 P01338,duplicate_payment,[],C0245,none,review
-P01339,early_discount,"[""INV-2026-106068""]",C0241,early_payment_discount,apply
+P01339,early_discount,"[""INV-2026-106068""]",C0241,early_payment_discount,review
 P01340,multi_invoice,"[""INV-2026-102865"", ""INV-2026-104928"", ""INV-2026-105054""]",C0299,none,apply
 P01341,exact_single,"[""INV-2026-105750""]",C0216,none,apply
-P01342,early_discount,"[""INV-2026-105993""]",C0272,early_payment_discount,apply
+P01342,early_discount,"[""INV-2026-105993""]",C0272,early_payment_discount,review
 P01343,exact_single,"[""INV-2026-100638""]",C0144,none,apply
 P01344,multi_invoice,"[""INV-2026-100615"", ""INV-2026-102140"", ""INV-2026-103413""]",C0309,none,apply
 P01345,exact_single,"[""INV-2026-101173""]",C0180,none,apply
@@ -1390,12 +1390,12 @@ P01388,multi_invoice,"[""INV-2026-100319"", ""INV-2026-101244"", ""INV-2026-1014
 P01389,duplicate_payment,[],C0203,none,review
 P01390,exact_single,"[""INV-2026-101366""]",C0113,none,apply
 P01391,exact_single,"[""INV-2026-103750""]",C0122,none,apply
-P01392,early_discount,"[""INV-2026-105170""]",C0255,early_payment_discount,apply
+P01392,early_discount,"[""INV-2026-105170""]",C0255,early_payment_discount,review
 P01393,bank_charges,"[""INV-2026-104633""]",C0225,bank_charges,apply
 P01394,multi_invoice,"[""INV-2026-103940"", ""INV-2026-106280""]",C0297,none,apply
 P01395,exact_single,"[""INV-2026-104095""]",C0239,none,apply
 P01396,multi_invoice,"[""INV-2026-100269"", ""INV-2026-101651""]",C0155,none,apply
-P01397,early_discount,"[""INV-2026-103598""]",C0066,early_payment_discount,apply
+P01397,early_discount,"[""INV-2026-103598""]",C0066,early_payment_discount,review
 P01398,multi_invoice,"[""INV-2026-100695"", ""INV-2026-100952"", ""INV-2026-101725"", ""INV-2026-104986"", ""INV-2026-105329""]",C0290,none,apply
 P01399,no_reference,"[""INV-2026-103446""]",C0038,none,apply
 P01400,multi_invoice,"[""INV-2026-100730"", ""INV-2026-101143"", ""INV-2026-104940""]",C0112,none,apply
@@ -1403,7 +1403,7 @@ P01401,exact_single,"[""INV-2026-104313""]",C0049,none,apply
 P01402,no_reference,"[""INV-2026-106295""]",C0201,none,apply
 P01403,no_reference,"[""INV-2026-105975""]",C0295,none,apply
 P01404,exact_single,"[""INV-2026-105877""]",C0295,none,apply
-P01405,early_discount,"[""INV-2026-103740""]",C0256,early_payment_discount,apply
+P01405,early_discount,"[""INV-2026-103740""]",C0256,early_payment_discount,review
 P01406,no_reference,"[""INV-2026-102007""]",C0227,none,apply
 P01407,multi_invoice,"[""INV-2026-100597"", ""INV-2026-100765"", ""INV-2026-106275"", ""INV-2026-106486""]",C0167,none,apply
 P01408,exact_single,"[""INV-2026-102102""]",C0006,none,apply
@@ -1518,7 +1518,7 @@ P01516,multi_invoice,"[""INV-2026-100121"", ""INV-2026-101290""]",C0153,none,app
 P01517,exact_single,"[""INV-2026-102018""]",C0276,none,apply
 P01518,exact_single,"[""INV-2026-106842""]",C0291,none,apply
 P01519,multi_invoice,"[""INV-2026-101056"", ""INV-2026-103315"", ""INV-2026-105778"", ""INV-2026-106556""]",C0184,none,apply
-P01520,early_discount,"[""INV-2026-101011""]",C0158,early_payment_discount,apply
+P01520,early_discount,"[""INV-2026-101011""]",C0158,early_payment_discount,review
 P01521,exact_single,"[""INV-2026-103271""]",C0039,none,apply
 P01522,exact_single,"[""INV-2026-103056""]",C0100,none,apply
 P01523,dispute_short_pay,"[""INV-2026-100028""]",C0312,dispute,review
@@ -1554,7 +1554,7 @@ P01552,exact_single,"[""INV-2026-105433""]",C0119,none,apply
 P01553,exact_single,"[""INV-2026-103589""]",C0175,none,apply
 P01554,bank_charges,"[""INV-2026-101501""]",C0284,bank_charges,apply
 P01555,no_reference,"[""INV-2026-105569""]",C0014,none,apply
-P01556,early_discount,"[""INV-2026-104537""]",C0242,early_payment_discount,apply
+P01556,early_discount,"[""INV-2026-104537""]",C0242,early_payment_discount,review
 P01557,partial_payment,"[""INV-2026-102953""]",C0029,partial_payment,review
 P01558,exact_single,"[""INV-2026-105093""]",C0104,none,apply
 P01559,exact_single,"[""INV-2026-103420""]",C0196,none,apply
@@ -1599,9 +1599,9 @@ P01597,multi_invoice,"[""INV-2026-100117"", ""INV-2026-100504"", ""INV-2026-1044
 P01598,exact_single,"[""INV-2026-106324""]",C0143,none,apply
 P01599,exact_single,"[""INV-2026-102436""]",C0117,none,apply
 P01600,no_reference,"[""INV-2026-105019""]",C0010,none,apply
-P01601,early_discount,"[""INV-2026-102390""]",C0110,early_payment_discount,apply
+P01601,early_discount,"[""INV-2026-102390""]",C0110,early_payment_discount,review
 P01602,exact_single,"[""INV-2026-103521""]",C0240,none,apply
-P01603,early_discount,"[""INV-2026-105489""]",C0284,early_payment_discount,apply
+P01603,early_discount,"[""INV-2026-105489""]",C0284,early_payment_discount,review
 P01604,no_reference,"[""INV-2026-104156""]",C0039,none,apply
 P01605,multi_invoice,"[""INV-2026-102125"", ""INV-2026-102238"", ""INV-2026-103196"", ""INV-2026-105061""]",C0318,none,apply
 P01606,no_reference,"[""INV-2026-102037""]",C0209,none,apply
@@ -1617,8 +1617,8 @@ P01615,no_reference,"[""INV-2026-101815""]",C0272,none,apply
 P01616,multi_invoice,"[""INV-2026-100465"", ""INV-2026-101874""]",C0240,none,apply
 P01617,dispute_short_pay,"[""INV-2026-103099""]",C0017,dispute,review
 P01618,partial_payment,"[""INV-2026-105048""]",C0133,partial_payment,review
-P01619,early_discount,"[""INV-2026-105938""]",C0035,early_payment_discount,apply
-P01620,early_discount,"[""INV-2026-106657""]",C0010,early_payment_discount,apply
+P01619,early_discount,"[""INV-2026-105938""]",C0035,early_payment_discount,review
+P01620,early_discount,"[""INV-2026-106657""]",C0010,early_payment_discount,review
 P01621,multi_invoice,"[""INV-2026-102202"", ""INV-2026-104199""]",C0007,none,apply
 P01622,wrong_reference,"[""INV-2026-100683""]",C0050,none,review
 P01623,partial_payment,"[""INV-2026-102512""]",C0065,partial_payment,review
@@ -1634,13 +1634,13 @@ P01632,exact_single,"[""INV-2026-100547""]",C0323,none,apply
 P01633,typo_reference,"[""INV-2026-106322""]",C0215,none,apply
 P01634,exact_single,"[""INV-2026-101229""]",C0265,none,apply
 P01635,bank_charges,"[""INV-2026-105326""]",C0116,bank_charges,apply
-P01636,early_discount,"[""INV-2026-103209""]",C0206,early_payment_discount,apply
+P01636,early_discount,"[""INV-2026-103209""]",C0206,early_payment_discount,review
 P01637,unidentified,"[""INV-2026-104576""]",C0039,none,review
 P01638,no_reference,"[""INV-2026-103803""]",C0113,none,apply
 P01639,duplicate_payment,[],C0138,none,review
 P01640,multi_invoice,"[""INV-2026-103593"", ""INV-2026-106466""]",C0097,none,apply
-P01641,early_discount,"[""INV-2026-103706""]",C0227,early_payment_discount,apply
-P01642,early_discount,"[""INV-2026-105169""]",C0188,early_payment_discount,apply
+P01641,early_discount,"[""INV-2026-103706""]",C0227,early_payment_discount,review
+P01642,early_discount,"[""INV-2026-105169""]",C0188,early_payment_discount,review
 P01643,bank_charges,"[""INV-2026-103392""]",C0138,bank_charges,apply
 P01644,multi_invoice,"[""INV-2026-100611"", ""INV-2026-101473"", ""INV-2026-106898""]",C0319,none,apply
 P01645,exact_single,"[""INV-2026-101548""]",C0071,none,apply
@@ -1674,7 +1674,7 @@ P01672,exact_single,"[""INV-2026-104864""]",C0191,none,apply
 P01673,typo_reference,"[""INV-2026-105211""]",C0240,none,apply
 P01674,exact_single,"[""INV-2026-100135""]",C0252,none,apply
 P01675,no_reference,"[""INV-2026-102861""]",C0048,none,apply
-P01676,early_discount,"[""INV-2026-104235""]",C0323,early_payment_discount,apply
+P01676,early_discount,"[""INV-2026-104235""]",C0323,early_payment_discount,review
 P01677,typo_reference,"[""INV-2026-103338""]",C0133,none,apply
 P01678,dispute_short_pay,"[""INV-2026-106125""]",C0143,dispute,review
 P01679,exact_single,"[""INV-2026-104813""]",C0185,none,apply
@@ -1713,19 +1713,19 @@ P01711,exact_single,"[""INV-2026-102110""]",C0113,none,apply
 P01712,no_reference,"[""INV-2026-106495""]",C0180,none,apply
 P01713,multi_invoice,"[""INV-2026-102709"", ""INV-2026-104933"", ""INV-2026-106697"", ""INV-2026-106721"", ""INV-2026-106999""]",C0084,none,apply
 P01714,exact_single,"[""INV-2026-101591""]",C0041,none,apply
-P01715,early_discount,"[""INV-2026-101074""]",C0210,early_payment_discount,apply
+P01715,early_discount,"[""INV-2026-101074""]",C0210,early_payment_discount,review
 P01716,exact_single,"[""INV-2026-103512""]",C0155,none,apply
 P01717,multi_invoice,"[""INV-2026-100836"", ""INV-2026-102275"", ""INV-2026-104825"", ""INV-2026-105566""]",C0301,none,apply
 P01718,multi_invoice,"[""INV-2026-100312"", ""INV-2026-101223"", ""INV-2026-102741"", ""INV-2026-104121""]",C0252,none,apply
 P01719,unidentified,"[""INV-2026-104621""]",C0202,none,review
 P01720,no_reference,"[""INV-2026-105171""]",C0289,none,apply
 P01721,bank_charges,"[""INV-2026-106890""]",C0212,bank_charges,apply
-P01722,early_discount,"[""INV-2026-103616""]",C0008,early_payment_discount,apply
+P01722,early_discount,"[""INV-2026-103616""]",C0008,early_payment_discount,review
 P01723,multi_invoice,"[""INV-2026-102303"", ""INV-2026-104078""]",C0054,none,apply
 P01724,typo_reference,"[""INV-2026-102310""]",C0048,none,apply
 P01725,no_reference,"[""INV-2026-100445""]",C0245,none,apply
 P01726,no_reference,"[""INV-2026-103105""]",C0177,none,apply
-P01727,early_discount,"[""INV-2026-101854""]",C0119,early_payment_discount,apply
+P01727,early_discount,"[""INV-2026-101854""]",C0119,early_payment_discount,review
 P01728,exact_single,"[""INV-2026-103699""]",C0020,none,apply
 P01729,bank_charges,"[""INV-2026-105743""]",C0167,bank_charges,apply
 P01730,exact_single,"[""INV-2026-104020""]",C0008,none,apply
@@ -1743,9 +1743,9 @@ P01741,bank_charges,"[""INV-2026-101489""]",C0048,bank_charges,apply
 P01742,dispute_short_pay,"[""INV-2026-106960""]",C0232,dispute,review
 P01743,no_reference,"[""INV-2026-102851""]",C0290,none,apply
 P01744,exact_single,"[""INV-2026-106511""]",C0202,none,apply
-P01745,early_discount,"[""INV-2026-105886""]",C0119,early_payment_discount,apply
-P01746,early_discount,"[""INV-2026-103117""]",C0119,early_payment_discount,apply
-P01747,early_discount,"[""INV-2026-106961""]",C0053,early_payment_discount,apply
+P01745,early_discount,"[""INV-2026-105886""]",C0119,early_payment_discount,review
+P01746,early_discount,"[""INV-2026-103117""]",C0119,early_payment_discount,review
+P01747,early_discount,"[""INV-2026-106961""]",C0053,early_payment_discount,review
 P01748,typo_reference,"[""INV-2026-103923""]",C0209,none,apply
 P01749,exact_single,"[""INV-2026-100329""]",C0212,none,apply
 P01750,dispute_short_pay,"[""INV-2026-103069""]",C0194,dispute,review
@@ -1786,7 +1786,7 @@ P01784,exact_single,"[""INV-2026-100015""]",C0274,none,apply
 P01785,bank_charges,"[""INV-2026-104894""]",C0233,bank_charges,apply
 P01786,partial_payment,"[""INV-2026-100091""]",C0256,partial_payment,review
 P01787,multi_invoice,"[""INV-2026-103584"", ""INV-2026-105325""]",C0087,none,apply
-P01788,early_discount,"[""INV-2026-100489""]",C0191,early_payment_discount,apply
+P01788,early_discount,"[""INV-2026-100489""]",C0191,early_payment_discount,review
 P01789,exact_single,"[""INV-2026-103889""]",C0115,none,apply
 P01790,exact_single,"[""INV-2026-100743""]",C0225,none,apply
 P01791,dispute_short_pay,"[""INV-2026-105092""]",C0222,dispute,review
@@ -1796,7 +1796,7 @@ P01794,typo_reference,"[""INV-2026-100600""]",C0147,none,apply
 P01795,bank_charges,"[""INV-2026-106411""]",C0137,bank_charges,apply
 P01796,exact_single,"[""INV-2026-104178""]",C0062,none,apply
 P01797,exact_single,"[""INV-2026-101860""]",C0065,none,apply
-P01798,early_discount,"[""INV-2026-105736""]",C0037,early_payment_discount,apply
+P01798,early_discount,"[""INV-2026-105736""]",C0037,early_payment_discount,review
 P01799,exact_single,"[""INV-2026-106859""]",C0050,none,apply
 P01800,exact_single,"[""INV-2026-102040""]",C0042,none,apply
 P01801,unidentified,"[""INV-2026-104581""]",C0264,none,review
@@ -1822,7 +1822,7 @@ P01820,exact_single,"[""INV-2026-106645""]",C0315,none,apply
 P01821,multi_invoice,"[""INV-2026-103738"", ""INV-2026-104287"", ""INV-2026-106209""]",C0133,none,apply
 P01822,typo_reference,"[""INV-2026-100001""]",C0167,none,apply
 P01823,wrong_reference,"[""INV-2026-103805""]",C0096,none,review
-P01824,early_discount,"[""INV-2026-105079""]",C0225,early_payment_discount,apply
+P01824,early_discount,"[""INV-2026-105079""]",C0225,early_payment_discount,review
 P01825,exact_single,"[""INV-2026-106831""]",C0274,none,apply
 P01826,wrong_reference,"[""INV-2026-104382""]",C0195,none,review
 P01827,exact_single,"[""INV-2026-100308""]",C0249,none,apply
@@ -1835,7 +1835,7 @@ P01833,multi_invoice,"[""INV-2026-101359"", ""INV-2026-104250"", ""INV-2026-1060
 P01834,multi_invoice,"[""INV-2026-100325"", ""INV-2026-102263"", ""INV-2026-103530""]",C0198,none,apply
 P01835,exact_single,"[""INV-2026-104731""]",C0319,none,apply
 P01836,exact_single,"[""INV-2026-104773""]",C0227,none,apply
-P01837,early_discount,"[""INV-2026-105744""]",C0120,early_payment_discount,apply
+P01837,early_discount,"[""INV-2026-105744""]",C0120,early_payment_discount,review
 P01838,no_reference,"[""INV-2026-106579""]",C0054,none,apply
 P01839,multi_invoice,"[""INV-2026-100017"", ""INV-2026-101931"", ""INV-2026-104483""]",C0249,none,apply
 P01840,exact_single,"[""INV-2026-100371""]",C0075,none,apply
@@ -1845,8 +1845,8 @@ P01843,multi_invoice,"[""INV-2026-103065"", ""INV-2026-104719"", ""INV-2026-1067
 P01844,exact_single,"[""INV-2026-106396""]",C0210,none,apply
 P01845,no_reference,"[""INV-2026-102052""]",C0077,none,apply
 P01846,typo_reference,"[""INV-2026-103951""]",C0199,none,apply
-P01847,early_discount,"[""INV-2026-100802""]",C0090,early_payment_discount,apply
-P01848,early_discount,"[""INV-2026-103302""]",C0201,early_payment_discount,apply
+P01847,early_discount,"[""INV-2026-100802""]",C0090,early_payment_discount,review
+P01848,early_discount,"[""INV-2026-103302""]",C0201,early_payment_discount,review
 P01849,exact_single,"[""INV-2026-100837""]",C0269,none,apply
 P01850,exact_single,"[""INV-2026-104451""]",C0064,none,apply
 P01851,wrong_reference,"[""INV-2026-105368""]",C0222,none,review
@@ -1883,7 +1883,7 @@ P01881,bank_charges,"[""INV-2026-105391""]",C0047,bank_charges,apply
 P01882,multi_invoice,"[""INV-2026-101325"", ""INV-2026-102706"", ""INV-2026-106403""]",C0237,none,apply
 P01883,no_reference,"[""INV-2026-100932""]",C0169,none,apply
 P01884,multi_invoice,"[""INV-2026-101837"", ""INV-2026-103462""]",C0233,none,apply
-P01885,early_discount,"[""INV-2026-105074""]",C0245,early_payment_discount,apply
+P01885,early_discount,"[""INV-2026-105074""]",C0245,early_payment_discount,review
 P01886,exact_single,"[""INV-2026-100167""]",C0115,none,apply
 P01887,exact_single,"[""INV-2026-106870""]",C0233,none,apply
 P01888,exact_single,"[""INV-2026-104949""]",C0117,none,apply
@@ -1908,14 +1908,14 @@ P01906,bank_charges,"[""INV-2026-103969""]",C0144,bank_charges,apply
 P01907,unidentified,"[""INV-2026-103171""]",C0050,none,review
 P01908,multi_invoice,"[""INV-2026-101274"", ""INV-2026-101342"", ""INV-2026-101562"", ""INV-2026-101888"", ""INV-2026-102420""]",C0064,none,apply
 P01909,typo_reference,"[""INV-2026-100053""]",C0234,none,apply
-P01910,early_discount,"[""INV-2026-104035""]",C0284,early_payment_discount,apply
+P01910,early_discount,"[""INV-2026-104035""]",C0284,early_payment_discount,review
 P01911,no_reference,"[""INV-2026-105451""]",C0167,none,apply
 P01912,exact_single,"[""INV-2026-104712""]",C0052,none,apply
 P01913,exact_single,"[""INV-2026-106498""]",C0006,none,apply
 P01914,partial_payment,"[""INV-2026-101297""]",C0301,partial_payment,review
 P01915,typo_reference,"[""INV-2026-103223""]",C0081,none,apply
 P01916,multi_invoice,"[""INV-2026-100920"", ""INV-2026-103001"", ""INV-2026-104527"", ""INV-2026-105223""]",C0194,none,apply
-P01917,early_discount,"[""INV-2026-105304""]",C0017,early_payment_discount,apply
+P01917,early_discount,"[""INV-2026-105304""]",C0017,early_payment_discount,review
 P01918,wrong_reference,"[""INV-2026-100824""]",C0153,none,review
 P01919,duplicate_payment,[],C0138,none,review
 P01920,no_reference,"[""INV-2026-102170""]",C0303,none,apply
@@ -1923,7 +1923,7 @@ P01921,unidentified,"[""INV-2026-100174""]",C0065,none,review
 P01922,typo_reference,"[""INV-2026-106489""]",C0094,none,apply
 P01923,unidentified,"[""INV-2026-106815""]",C0217,none,review
 P01924,exact_single,"[""INV-2026-102383""]",C0099,none,apply
-P01925,early_discount,"[""INV-2026-101614""]",C0138,early_payment_discount,apply
+P01925,early_discount,"[""INV-2026-101614""]",C0138,early_payment_discount,review
 P01926,exact_single,"[""INV-2026-105997""]",C0209,none,apply
 P01927,exact_single,"[""INV-2026-102077""]",C0025,none,apply
 P01928,exact_single,"[""INV-2026-101521""]",C0291,none,apply
@@ -1972,7 +1972,7 @@ P01970,exact_single,"[""INV-2026-104654""]",C0321,none,apply
 P01971,exact_single,"[""INV-2026-106270""]",C0143,none,apply
 P01972,no_reference,"[""INV-2026-100780""]",C0120,none,apply
 P01973,typo_reference,"[""INV-2026-106685""]",C0231,none,apply
-P01974,early_discount,"[""INV-2026-106804""]",C0241,early_payment_discount,apply
+P01974,early_discount,"[""INV-2026-106804""]",C0241,early_payment_discount,review
 P01975,multi_invoice,"[""INV-2026-100151"", ""INV-2026-100682""]",C0028,none,apply
 P01976,exact_single,"[""INV-2026-104607""]",C0050,none,apply
 P01977,partial_payment,"[""INV-2026-102621""]",C0009,partial_payment,review
@@ -2024,13 +2024,13 @@ P02022,exact_single,"[""INV-2026-103552""]",C0274,none,apply
 P02023,no_reference,"[""INV-2026-100973""]",C0231,none,apply
 P02024,exact_single,"[""INV-2026-103035""]",C0298,none,apply
 P02025,exact_single,"[""INV-2026-103280""]",C0249,none,apply
-P02026,early_discount,"[""INV-2026-100055""]",C0180,early_payment_discount,apply
+P02026,early_discount,"[""INV-2026-100055""]",C0180,early_payment_discount,review
 P02027,exact_single,"[""INV-2026-103147""]",C0138,none,apply
 P02028,unidentified,"[""INV-2026-101542""]",C0186,none,review
 P02029,bank_charges,"[""INV-2026-104911""]",C0145,bank_charges,apply
-P02030,early_discount,"[""INV-2026-106084""]",C0119,early_payment_discount,apply
+P02030,early_discount,"[""INV-2026-106084""]",C0119,early_payment_discount,review
 P02031,exact_single,"[""INV-2026-100524""]",C0113,none,apply
-P02032,early_discount,"[""INV-2026-101415""]",C0090,early_payment_discount,apply
+P02032,early_discount,"[""INV-2026-101415""]",C0090,early_payment_discount,review
 P02033,wrong_reference,"[""INV-2026-105709""]",C0252,none,review
 P02034,no_reference,"[""INV-2026-102039""]",C0162,none,apply
 P02035,no_reference,"[""INV-2026-101581""]",C0160,none,apply
@@ -2085,7 +2085,7 @@ P02083,unidentified,"[""INV-2026-101311""]",C0090,none,review
 P02084,exact_single,"[""INV-2026-106941""]",C0064,none,apply
 P02085,bank_charges,"[""INV-2026-106309""]",C0233,bank_charges,apply
 P02086,bank_charges,"[""INV-2026-101016""]",C0268,bank_charges,apply
-P02087,early_discount,"[""INV-2026-106621""]",C0188,early_payment_discount,apply
+P02087,early_discount,"[""INV-2026-106621""]",C0188,early_payment_discount,review
 P02088,exact_single,"[""INV-2026-106430""]",C0177,none,apply
 P02089,exact_single,"[""INV-2026-100000""]",C0319,none,apply
 P02090,exact_single,"[""INV-2026-100717""]",C0250,none,apply
@@ -2154,7 +2154,7 @@ P02152,multi_invoice,"[""INV-2026-101905"", ""INV-2026-102254"", ""INV-2026-1023
 P02153,exact_single,"[""INV-2026-103893""]",C0274,none,apply
 P02154,exact_single,"[""INV-2026-102022""]",C0186,none,apply
 P02155,multi_invoice,"[""INV-2026-105879"", ""INV-2026-106753""]",C0245,none,apply
-P02156,early_discount,"[""INV-2026-103952""]",C0155,early_payment_discount,apply
+P02156,early_discount,"[""INV-2026-103952""]",C0155,early_payment_discount,review
 P02157,partial_payment,"[""INV-2026-106745""]",C0099,partial_payment,review
 P02158,duplicate_payment,[],C0019,none,review
 P02159,exact_single,"[""INV-2026-106868""]",C0116,none,apply
@@ -2188,14 +2188,14 @@ P02186,exact_single,"[""INV-2026-100227""]",C0142,none,apply
 P02187,exact_single,"[""INV-2026-106835""]",C0206,none,apply
 P02188,exact_single,"[""INV-2026-104878""]",C0196,none,apply
 P02189,exact_single,"[""INV-2026-102111""]",C0136,none,apply
-P02190,early_discount,"[""INV-2026-105950""]",C0142,early_payment_discount,apply
+P02190,early_discount,"[""INV-2026-105950""]",C0142,early_payment_discount,review
 P02191,exact_single,"[""INV-2026-102376""]",C0071,none,apply
 P02192,exact_single,"[""INV-2026-106221""]",C0200,none,apply
 P02193,typo_reference,"[""INV-2026-106978""]",C0042,none,apply
 P02194,exact_single,"[""INV-2026-104220""]",C0138,none,apply
 P02195,wrong_reference,"[""INV-2026-105592""]",C0065,none,review
 P02196,duplicate_payment,[],C0245,none,review
-P02197,early_discount,"[""INV-2026-103458""]",C0198,early_payment_discount,apply
+P02197,early_discount,"[""INV-2026-103458""]",C0198,early_payment_discount,review
 P02198,exact_single,"[""INV-2026-106161""]",C0249,none,apply
 P02199,exact_single,"[""INV-2026-104629""]",C0044,none,apply
 P02200,exact_single,"[""INV-2026-104336""]",C0075,none,apply
@@ -2249,9 +2249,9 @@ P02247,exact_single,"[""INV-2026-104419""]",C0176,none,apply
 P02248,multi_invoice,"[""INV-2026-101952"", ""INV-2026-104138"", ""INV-2026-105580"", ""INV-2026-105976""]",C0035,none,apply
 P02249,unidentified,"[""INV-2026-105036""]",C0250,none,review
 P02250,exact_single,"[""INV-2026-101613""]",C0145,none,apply
-P02251,early_discount,"[""INV-2026-104609""]",C0076,early_payment_discount,apply
+P02251,early_discount,"[""INV-2026-104609""]",C0076,early_payment_discount,review
 P02252,no_reference,"[""INV-2026-103054""]",C0195,none,apply
-P02253,early_discount,"[""INV-2026-100109""]",C0237,early_payment_discount,apply
+P02253,early_discount,"[""INV-2026-100109""]",C0237,early_payment_discount,review
 P02254,duplicate_payment,[],C0256,none,review
 P02255,unidentified,"[""INV-2026-103509""]",C0200,none,review
 P02256,no_reference,"[""INV-2026-102916""]",C0313,none,apply
@@ -2263,7 +2263,7 @@ P02261,exact_single,"[""INV-2026-103371""]",C0231,none,apply
 P02262,exact_single,"[""INV-2026-100127""]",C0044,none,apply
 P02263,exact_single,"[""INV-2026-101918""]",C0268,none,apply
 P02264,no_reference,"[""INV-2026-106834""]",C0245,none,apply
-P02265,early_discount,"[""INV-2026-102971""]",C0076,early_payment_discount,apply
+P02265,early_discount,"[""INV-2026-102971""]",C0076,early_payment_discount,review
 P02266,unidentified,"[""INV-2026-105250""]",C0268,none,review
 P02267,exact_single,"[""INV-2026-102839""]",C0142,none,apply
 P02268,typo_reference,"[""INV-2026-100900""]",C0071,none,apply
@@ -2271,7 +2271,7 @@ P02269,bank_charges,"[""INV-2026-102431""]",C0245,bank_charges,apply
 P02270,multi_invoice,"[""INV-2026-100758"", ""INV-2026-105742"", ""INV-2026-106090"", ""INV-2026-106190""]",C0174,none,apply
 P02271,exact_single,"[""INV-2026-105076""]",C0179,none,apply
 P02272,no_reference,"[""INV-2026-101972""]",C0076,none,apply
-P02273,early_discount,"[""INV-2026-102057""]",C0042,early_payment_discount,apply
+P02273,early_discount,"[""INV-2026-102057""]",C0042,early_payment_discount,review
 P02274,exact_single,"[""INV-2026-106796""]",C0197,none,apply
 P02275,unidentified,"[""INV-2026-100134""]",C0284,none,review
 P02276,exact_single,"[""INV-2026-105585""]",C0153,none,apply
@@ -2281,7 +2281,7 @@ P02279,multi_invoice,"[""INV-2026-104141"", ""INV-2026-105121"", ""INV-2026-1063
 P02280,dispute_short_pay,"[""INV-2026-103956""]",C0232,dispute,review
 P02281,exact_single,"[""INV-2026-105035""]",C0041,none,apply
 P02282,unidentified,"[""INV-2026-106869""]",C0180,none,review
-P02283,early_discount,"[""INV-2026-105295""]",C0191,early_payment_discount,apply
+P02283,early_discount,"[""INV-2026-105295""]",C0191,early_payment_discount,review
 P02284,no_reference,"[""INV-2026-102894""]",C0237,none,apply
 P02285,duplicate_payment,[],C0065,none,review
 P02286,duplicate_payment,[],C0242,none,review
@@ -2314,7 +2314,7 @@ P02312,no_reference,"[""INV-2026-106672""]",C0035,none,apply
 P02313,multi_invoice,"[""INV-2026-102231"", ""INV-2026-105747""]",C0231,none,apply
 P02314,no_reference,"[""INV-2026-100563""]",C0217,none,apply
 P02315,exact_single,"[""INV-2026-102364""]",C0209,none,apply
-P02316,early_discount,"[""INV-2026-105823""]",C0217,early_payment_discount,apply
+P02316,early_discount,"[""INV-2026-105823""]",C0217,early_payment_discount,review
 P02317,multi_invoice,"[""INV-2026-100021"", ""INV-2026-100087"", ""INV-2026-103168"", ""INV-2026-105840""]",C0035,none,apply
 P02318,exact_single,"[""INV-2026-106861""]",C0291,none,apply
 P02319,multi_invoice,"[""INV-2026-100263"", ""INV-2026-103453""]",C0142,none,apply
@@ -2346,7 +2346,7 @@ P02344,no_reference,"[""INV-2026-102942""]",C0245,none,apply
 P02345,exact_single,"[""INV-2026-100963""]",C0117,none,apply
 P02346,no_reference,"[""INV-2026-100005""]",C0194,none,apply
 P02347,exact_single,"[""INV-2026-100358""]",C0301,none,apply
-P02348,early_discount,"[""INV-2026-106257""]",C0237,early_payment_discount,apply
+P02348,early_discount,"[""INV-2026-106257""]",C0237,early_payment_discount,review
 P02349,dispute_short_pay,"[""INV-2026-100651""]",C0153,dispute,review
 P02350,exact_single,"[""INV-2026-105795""]",C0209,none,apply
 P02351,typo_reference,"[""INV-2026-105901""]",C0179,none,apply
@@ -2358,7 +2358,7 @@ P02356,bank_charges,"[""INV-2026-103254""]",C0217,bank_charges,apply
 P02357,duplicate_payment,[],C0115,none,review
 P02358,multi_invoice,"[""INV-2026-104689"", ""INV-2026-106843""]",C0117,none,apply
 P02359,exact_single,"[""INV-2026-106206""]",C0153,none,apply
-P02360,early_discount,"[""INV-2026-104275""]",C0071,early_payment_discount,apply
+P02360,early_discount,"[""INV-2026-104275""]",C0071,early_payment_discount,review
 P02361,dispute_short_pay,"[""INV-2026-101976""]",C0064,dispute,review
 P02362,unidentified,"[""INV-2026-103146""]",C0065,none,review
 P02363,exact_single,"[""INV-2026-105851""]",C0047,none,apply
@@ -2375,7 +2375,7 @@ P02373,bank_charges,"[""INV-2026-106025""]",C0310,bank_charges,apply
 P02374,wrong_reference,"[""INV-2026-103981""]",C0047,none,review
 P02375,exact_single,"[""INV-2026-102850""]",C0017,none,apply
 P02376,typo_reference,"[""INV-2026-102277""]",C0232,none,apply
-P02377,early_discount,"[""INV-2026-104806""]",C0199,early_payment_discount,apply
+P02377,early_discount,"[""INV-2026-104806""]",C0199,early_payment_discount,review
 P02378,exact_single,"[""INV-2026-102209""]",C0041,none,apply
 P02379,partial_payment,"[""INV-2026-103542""]",C0250,partial_payment,review
 P02380,exact_single,"[""INV-2026-102084""]",C0197,none,apply
@@ -2412,7 +2412,7 @@ P02410,exact_single,"[""INV-2026-103020""]",C0200,none,apply
 P02411,no_reference,"[""INV-2026-103164""]",C0065,none,apply
 P02412,exact_single,"[""INV-2026-106502""]",C0179,none,apply
 P02413,exact_single,"[""INV-2026-102358""]",C0249,none,apply
-P02414,early_discount,"[""INV-2026-104728""]",C0237,early_payment_discount,apply
+P02414,early_discount,"[""INV-2026-104728""]",C0237,early_payment_discount,review
 P02415,exact_single,"[""INV-2026-106319""]",C0245,none,apply
 P02416,exact_single,"[""INV-2026-106519""]",C0318,none,apply
 P02417,multi_invoice,"[""INV-2026-102438"", ""INV-2026-102494"", ""INV-2026-105910""]",C0050,none,apply
@@ -2427,7 +2427,7 @@ P02425,unidentified,"[""INV-2026-100944""]",C0047,none,review
 P02426,dispute_short_pay,"[""INV-2026-103358""]",C0035,dispute,review
 P02427,dispute_short_pay,"[""INV-2026-106031""]",C0142,dispute,review
 P02428,duplicate_payment,[],C0138,none,review
-P02429,early_discount,"[""INV-2026-100054""]",C0232,early_payment_discount,apply
+P02429,early_discount,"[""INV-2026-100054""]",C0232,early_payment_discount,review
 P02430,exact_single,"[""INV-2026-103354""]",C0144,none,apply
 P02431,exact_single,"[""INV-2026-105255""]",C0232,none,apply
 P02432,exact_single,"[""INV-2026-100842""]",C0268,none,apply
@@ -2448,7 +2448,7 @@ P02446,multi_invoice,"[""INV-2026-101117"", ""INV-2026-101675"", ""INV-2026-1021
 P02447,exact_single,"[""INV-2026-103820""]",C0167,none,apply
 P02448,multi_invoice,"[""INV-2026-100228"", ""INV-2026-103083"", ""INV-2026-104034"", ""INV-2026-105010"", ""INV-2026-105953""]",C0087,none,apply
 P02449,typo_reference,"[""INV-2026-100122""]",C0044,none,apply
-P02450,early_discount,"[""INV-2026-100770""]",C0295,early_payment_discount,apply
+P02450,early_discount,"[""INV-2026-100770""]",C0295,early_payment_discount,review
 P02451,unidentified,"[""INV-2026-100795""]",C0268,none,review
 P02452,exact_single,"[""INV-2026-106967""]",C0037,none,apply
 P02453,multi_invoice,"[""INV-2026-101264"", ""INV-2026-101555"", ""INV-2026-105972""]",C0318,none,apply
@@ -2461,7 +2461,7 @@ P02459,bank_charges,"[""INV-2026-103067""]",C0284,bank_charges,apply
 P02460,partial_payment,"[""INV-2026-100520""]",C0232,partial_payment,review
 P02461,multi_invoice,"[""INV-2026-100372"", ""INV-2026-101050"", ""INV-2026-105386"", ""INV-2026-106006""]",C0225,none,apply
 P02462,typo_reference,"[""INV-2026-105221""]",C0310,none,apply
-P02463,early_discount,"[""INV-2026-105415""]",C0071,early_payment_discount,apply
+P02463,early_discount,"[""INV-2026-105415""]",C0071,early_payment_discount,review
 P02464,wrong_reference,"[""INV-2026-103793""]",C0099,none,review
 P02465,exact_single,"[""INV-2026-104841""]",C0249,none,apply
 P02466,multi_invoice,"[""INV-2026-104649"", ""INV-2026-105826""]",C0041,none,apply
@@ -2489,7 +2489,7 @@ P02487,multi_invoice,"[""INV-2026-100058"", ""INV-2026-106194"", ""INV-2026-1067
 P02488,exact_single,"[""INV-2026-101809""]",C0225,none,apply
 P02489,no_reference,"[""INV-2026-104366""]",C0200,none,apply
 P02490,bank_charges,"[""INV-2026-104024""]",C0179,bank_charges,apply
-P02491,early_discount,"[""INV-2026-101885""]",C0318,early_payment_discount,apply
+P02491,early_discount,"[""INV-2026-101885""]",C0318,early_payment_discount,review
 P02492,multi_invoice,"[""INV-2026-105140"", ""INV-2026-106359""]",C0274,none,apply
 P02493,partial_payment,"[""INV-2026-104003""]",C0249,partial_payment,review
 P02494,bank_charges,"[""INV-2026-101959""]",C0198,bank_charges,apply
@@ -2545,7 +2545,7 @@ P02543,exact_single,"[""INV-2026-102024""]",C0200,none,apply
 P02544,exact_single,"[""INV-2026-101242""]",C0245,none,apply
 P02545,exact_single,"[""INV-2026-101142""]",C0064,none,apply
 P02546,exact_single,"[""INV-2026-106669""]",C0198,none,apply
-P02547,early_discount,"[""INV-2026-105951""]",C0052,early_payment_discount,apply
+P02547,early_discount,"[""INV-2026-105951""]",C0052,early_payment_discount,review
 P02548,exact_single,"[""INV-2026-102678""]",C0064,none,apply
 P02549,exact_single,"[""INV-2026-102036""]",C0050,none,apply
 P02550,bank_charges,"[""INV-2026-103831""]",C0044,bank_charges,apply
@@ -2553,7 +2553,7 @@ P02551,wrong_reference,"[""INV-2026-103394""]",C0064,none,review
 P02552,no_reference,"[""INV-2026-106234""]",C0071,none,apply
 P02553,multi_invoice,"[""INV-2026-101734"", ""INV-2026-102354"", ""INV-2026-102699"", ""INV-2026-103454"", ""INV-2026-105148""]",C0142,none,apply
 P02554,exact_single,"[""INV-2026-104397""]",C0268,none,apply
-P02555,early_discount,"[""INV-2026-104447""]",C0274,early_payment_discount,apply
+P02555,early_discount,"[""INV-2026-104447""]",C0274,early_payment_discount,review
 P02556,multi_invoice,"[""INV-2026-100673"", ""INV-2026-101385"", ""INV-2026-101867"", ""INV-2026-105593""]",C0047,none,apply
 P02557,multi_invoice,"[""INV-2026-100316"", ""INV-2026-103559"", ""INV-2026-106134"", ""INV-2026-106710""]",C0065,none,apply
 P02558,exact_single,"[""INV-2026-101544""]",C0245,none,apply
@@ -2567,7 +2567,7 @@ P02565,exact_single,"[""INV-2026-105849""]",C0232,none,apply
 P02566,exact_single,"[""INV-2026-104308""]",C0245,none,apply
 P02567,multi_invoice,"[""INV-2026-104669"", ""INV-2026-105691"", ""INV-2026-105761""]",C0065,none,apply
 P02568,multi_invoice,"[""INV-2026-101226"", ""INV-2026-102237"", ""INV-2026-102430"", ""INV-2026-105934""]",C0065,none,apply
-P02569,early_discount,"[""INV-2026-106044""]",C0071,early_payment_discount,apply
+P02569,early_discount,"[""INV-2026-106044""]",C0071,early_payment_discount,review
 P02570,typo_reference,"[""INV-2026-104830""]",C0217,none,apply
 P02571,exact_single,"[""INV-2026-103408""]",C0318,none,apply
 P02572,exact_single,"[""INV-2026-104845""]",C0071,none,apply
@@ -2607,7 +2607,7 @@ P02605,exact_single,"[""INV-2026-102925""]",C0310,none,apply
 P02606,bank_charges,"[""INV-2026-102661""]",C0167,bank_charges,apply
 P02607,bank_charges,"[""INV-2026-105930""]",C0065,bank_charges,apply
 P02608,dispute_short_pay,"[""INV-2026-101053""]",C0217,dispute,review
-P02609,early_discount,"[""INV-2026-105644""]",C0197,early_payment_discount,apply
+P02609,early_discount,"[""INV-2026-105644""]",C0197,early_payment_discount,review
 P02610,bank_charges,"[""INV-2026-103759""]",C0310,bank_charges,apply
 P02611,partial_payment,"[""INV-2026-105940""]",C0076,partial_payment,review
 P02612,bank_charges,"[""INV-2026-106435""]",C0245,bank_charges,apply
@@ -2653,7 +2653,7 @@ P02651,exact_single,"[""INV-2026-100890""]",C0318,none,apply
 P02652,bank_charges,"[""INV-2026-105908""]",C0310,bank_charges,apply
 P02653,exact_single,"[""INV-2026-104872""]",C0318,none,apply
 P02654,duplicate_payment,[],C0197,none,review
-P02655,early_discount,"[""INV-2026-100956""]",C0035,early_payment_discount,apply
+P02655,early_discount,"[""INV-2026-100956""]",C0035,early_payment_discount,review
 P02656,exact_single,"[""INV-2026-100381""]",C0071,none,apply
 P02657,exact_single,"[""INV-2026-100897""]",C0245,none,apply
 P02658,exact_single,"[""INV-2026-100305""]",C0232,none,apply
@@ -2689,7 +2689,7 @@ P02687,exact_single,"[""INV-2026-105131""]",C0245,none,apply
 P02688,exact_single,"[""INV-2026-102030""]",C0268,none,apply
 P02689,exact_single,"[""INV-2026-103518""]",C0047,none,apply
 P02690,typo_reference,"[""INV-2026-105692""]",C0044,none,apply
-P02691,early_discount,"[""INV-2026-100203""]",C0268,early_payment_discount,apply
+P02691,early_discount,"[""INV-2026-100203""]",C0268,early_payment_discount,review
 P02692,typo_reference,"[""INV-2026-105425""]",C0071,none,apply
 P02693,typo_reference,"[""INV-2026-103702""]",C0268,none,apply
 P02694,typo_reference,"[""INV-2026-104666""]",C0138,none,apply
@@ -2704,7 +2704,7 @@ P02702,exact_single,"[""INV-2026-101662""]",C0268,none,apply
 P02703,exact_single,"[""INV-2026-105476""]",C0232,none,apply
 P02704,typo_reference,"[""INV-2026-101441""]",C0065,none,apply
 P02705,unidentified,"[""INV-2026-101757""]",C0197,none,review
-P02706,early_discount,"[""INV-2026-101664""]",C0017,early_payment_discount,apply
+P02706,early_discount,"[""INV-2026-101664""]",C0017,early_payment_discount,review
 P02707,wrong_reference,"[""INV-2026-106248""]",C0017,none,review
 P02708,typo_reference,"[""INV-2026-103734""]",C0310,none,apply
 P02709,exact_single,"[""INV-2026-103231""]",C0310,none,apply
@@ -2727,7 +2727,7 @@ P02725,exact_single,"[""INV-2026-106329""]",C0017,none,apply
 P02726,unidentified,"[""INV-2026-101895""]",C0065,none,review
 P02727,typo_reference,"[""INV-2026-100723""]",C0138,none,apply
 P02728,exact_single,"[""INV-2026-105806""]",C0047,none,apply
-P02729,early_discount,"[""INV-2026-103098""]",C0050,early_payment_discount,apply
+P02729,early_discount,"[""INV-2026-103098""]",C0050,early_payment_discount,review
 P02730,no_reference,"[""INV-2026-106285""]",C0050,none,apply
 P02731,exact_single,"[""INV-2026-106339""]",C0200,none,apply
 P02732,exact_single,"[""INV-2026-105404""]",C0142,none,apply
@@ -2796,8 +2796,8 @@ P02794,bank_charges,"[""INV-2026-105297""]",C0318,bank_charges,apply
 P02795,exact_single,"[""INV-2026-104989""]",C0099,none,apply
 P02796,exact_single,"[""INV-2026-104223""]",C0044,none,apply
 P02797,exact_single,"[""INV-2026-103608""]",C0237,none,apply
-P02798,early_discount,"[""INV-2026-106461""]",C0017,early_payment_discount,apply
-P02799,early_discount,"[""INV-2026-103473""]",C0197,early_payment_discount,apply
+P02798,early_discount,"[""INV-2026-106461""]",C0017,early_payment_discount,review
+P02799,early_discount,"[""INV-2026-103473""]",C0197,early_payment_discount,review
 P02800,exact_single,"[""INV-2026-101012""]",C0237,none,apply
 P02801,typo_reference,"[""INV-2026-102244""]",C0017,none,apply
 P02802,bank_charges,"[""INV-2026-103442""]",C0200,bank_charges,apply
@@ -2830,7 +2830,7 @@ P02828,typo_reference,"[""INV-2026-104810""]",C0200,none,apply
 P02829,typo_reference,"[""INV-2026-105108""]",C0268,none,apply
 P02830,exact_single,"[""INV-2026-102982""]",C0142,none,apply
 P02831,multi_invoice,"[""INV-2026-101922"", ""INV-2026-102384"", ""INV-2026-102405""]",C0138,none,apply
-P02832,early_discount,"[""INV-2026-100972""]",C0099,early_payment_discount,apply
+P02832,early_discount,"[""INV-2026-100972""]",C0099,early_payment_discount,review
 P02833,no_reference,"[""INV-2026-101182""]",C0268,none,apply
 P02834,unidentified,"[""INV-2026-100237""]",C0138,none,review
 P02835,typo_reference,"[""INV-2026-103195""]",C0099,none,apply
@@ -2862,11 +2862,11 @@ P02860,multi_invoice,"[""INV-2026-100241"", ""INV-2026-101022"", ""INV-2026-1040
 P02861,multi_invoice,"[""INV-2026-100883"", ""INV-2026-106052"", ""INV-2026-106490""]",C0099,none,apply
 P02862,exact_single,"[""INV-2026-101066""]",C0232,none,apply
 P02863,multi_invoice,"[""INV-2026-100689"", ""INV-2026-103395"", ""INV-2026-103877""]",C0142,none,apply
-P02864,early_discount,"[""INV-2026-102363""]",C0071,early_payment_discount,apply
+P02864,early_discount,"[""INV-2026-102363""]",C0071,early_payment_discount,review
 P02865,exact_single,"[""INV-2026-105378""]",C0071,none,apply
 P02866,exact_single,"[""INV-2026-106152""]",C0200,none,apply
 P02867,exact_single,"[""INV-2026-101992""]",C0071,none,apply
-P02868,early_discount,"[""INV-2026-101131""]",C0232,early_payment_discount,apply
+P02868,early_discount,"[""INV-2026-101131""]",C0232,early_payment_discount,review
 P02869,dispute_short_pay,"[""INV-2026-105824""]",C0138,dispute,review
 P02870,dispute_short_pay,"[""INV-2026-102766""]",C0186,dispute,review
 P02871,partial_payment,"[""INV-2026-101427""]",C0071,partial_payment,review
@@ -2884,7 +2884,7 @@ P02882,exact_single,"[""INV-2026-101925""]",C0310,none,apply
 P02883,exact_single,"[""INV-2026-102603""]",C0318,none,apply
 P02884,typo_reference,"[""INV-2026-102634""]",C0071,none,apply
 P02885,exact_single,"[""INV-2026-103305""]",C0099,none,apply
-P02886,early_discount,"[""INV-2026-103846""]",C0318,early_payment_discount,apply
+P02886,early_discount,"[""INV-2026-103846""]",C0318,early_payment_discount,review
 P02887,exact_single,"[""INV-2026-101514""]",C0268,none,apply
 P02888,multi_invoice,"[""INV-2026-105110"", ""INV-2026-105328""]",C0197,none,apply
 P02889,multi_invoice,"[""INV-2026-100700"", ""INV-2026-101971"", ""INV-2026-104342"", ""INV-2026-106193"", ""INV-2026-106358""]",C0138,none,apply
@@ -2900,7 +2900,7 @@ P02898,no_reference,"[""INV-2026-104216""]",C0232,none,apply
 P02899,duplicate_payment,[],C0050,none,review
 P02900,partial_payment,"[""INV-2026-101019""]",C0099,partial_payment,review
 P02901,typo_reference,"[""INV-2026-103879""]",C0044,none,apply
-P02902,early_discount,"[""INV-2026-105883""]",C0138,early_payment_discount,apply
+P02902,early_discount,"[""INV-2026-105883""]",C0138,early_payment_discount,review
 P02903,exact_single,"[""INV-2026-105645""]",C0318,none,apply
 P02904,exact_single,"[""INV-2026-105942""]",C0197,none,apply
 P02905,partial_payment,"[""INV-2026-102826""]",C0044,partial_payment,review
@@ -2917,7 +2917,7 @@ P02915,wrong_reference,"[""INV-2026-106928""]",C0232,none,review
 P02916,multi_invoice,"[""INV-2026-100834"", ""INV-2026-104693"", ""INV-2026-104943"", ""INV-2026-105641"", ""INV-2026-105695""]",C0138,none,apply
 P02917,bank_charges,"[""INV-2026-100125""]",C0186,bank_charges,apply
 P02918,exact_single,"[""INV-2026-105807""]",C0017,none,apply
-P02919,early_discount,"[""INV-2026-105632""]",C0268,early_payment_discount,apply
+P02919,early_discount,"[""INV-2026-105632""]",C0268,early_payment_discount,review
 P02920,multi_invoice,"[""INV-2026-100728"", ""INV-2026-101910"", ""INV-2026-104033"", ""INV-2026-106032"", ""INV-2026-106811""]",C0197,none,apply
 P02921,exact_single,"[""INV-2026-106813""]",C0310,none,apply
 P02922,bank_charges,"[""INV-2026-105534""]",C0186,bank_charges,apply
@@ -2946,14 +2946,14 @@ P02944,exact_single,"[""INV-2026-101364""]",C0044,none,apply
 P02945,exact_single,"[""INV-2026-104833""]",C0044,none,apply
 P02946,exact_single,"[""INV-2026-106536""]",C0245,none,apply
 P02947,exact_single,"[""INV-2026-104185""]",C0138,none,apply
-P02948,early_discount,"[""INV-2026-101281""]",C0017,early_payment_discount,apply
+P02948,early_discount,"[""INV-2026-101281""]",C0017,early_payment_discount,review
 P02949,no_reference,"[""INV-2026-106439""]",C0268,none,apply
 P02950,wrong_reference,"[""INV-2026-101060""]",C0138,none,review
 P02951,partial_payment,"[""INV-2026-102567""]",C0044,partial_payment,review
 P02952,no_reference,"[""INV-2026-105504""]",C0268,none,apply
 P02953,no_reference,"[""INV-2026-102652""]",C0099,none,apply
 P02954,exact_single,"[""INV-2026-102410""]",C0232,none,apply
-P02955,early_discount,"[""INV-2026-106143""]",C0138,early_payment_discount,apply
+P02955,early_discount,"[""INV-2026-106143""]",C0138,early_payment_discount,review
 P02956,wrong_reference,"[""INV-2026-103345""]",C0268,none,review
 P02957,exact_single,"[""INV-2026-100912""]",C0142,none,apply
 P02958,exact_single,"[""INV-2026-103516""]",C0138,none,apply
@@ -3002,7 +3002,7 @@ P03000,multi_invoice,"[""INV-2026-101965"", ""INV-2026-102877""]",C0232,none,app
 P03001,duplicate_payment,[],C0197,none,review
 P03002,wrong_reference,"[""INV-2026-105846""]",C0245,none,review
 P03003,exact_single,"[""INV-2026-103130""]",C0197,none,apply
-P03004,early_discount,"[""INV-2026-102636""]",C0138,early_payment_discount,apply
+P03004,early_discount,"[""INV-2026-102636""]",C0138,early_payment_discount,review
 P03005,typo_reference,"[""INV-2026-100118""]",C0138,none,apply
 P03006,wrong_reference,"[""INV-2026-103693""]",C0138,none,review
 P03007,exact_single,"[""INV-2026-106075""]",C0197,none,apply
@@ -3013,7 +3013,7 @@ P03011,typo_reference,"[""INV-2026-102905""]",C0186,none,apply
 P03012,exact_single,"[""INV-2026-106384""]",C0245,none,apply
 P03013,dispute_short_pay,"[""INV-2026-100961""]",C0186,dispute,review
 P03014,multi_invoice,"[""INV-2026-100186"", ""INV-2026-105367"", ""INV-2026-105701""]",C0138,none,apply
-P03015,early_discount,"[""INV-2026-104491""]",C0197,early_payment_discount,apply
+P03015,early_discount,"[""INV-2026-104491""]",C0197,early_payment_discount,review
 P03016,exact_single,"[""INV-2026-102880""]",C0197,none,apply
 P03017,no_reference,"[""INV-2026-106874""]",C0245,none,apply
 P03018,dispute_short_pay,"[""INV-2026-103747""]",C0138,dispute,review
@@ -3139,14 +3139,14 @@ P03137,exact_single,"[""INV-2026-103795""]",C0017,none,apply
 P03138,exact_single,"[""INV-2026-101051""]",C0245,none,apply
 P03139,exact_single,"[""INV-2026-101822""]",C0245,none,apply
 P03140,multi_invoice,"[""INV-2026-100665"", ""INV-2026-103955"", ""INV-2026-106715""]",C0017,none,apply
-P03141,early_discount,"[""INV-2026-102378""]",C0017,early_payment_discount,apply
+P03141,early_discount,"[""INV-2026-102378""]",C0017,early_payment_discount,review
 P03142,duplicate_payment,[],C0039,none,review
 P03143,exact_single,"[""INV-2026-106063""]",C0142,none,apply
-P03144,early_discount,"[""INV-2026-106313""]",C0245,early_payment_discount,apply
+P03144,early_discount,"[""INV-2026-106313""]",C0245,early_payment_discount,review
 P03145,exact_single,"[""INV-2026-104816""]",C0138,none,apply
 P03146,typo_reference,"[""INV-2026-102527""]",C0197,none,apply
 P03147,bank_charges,"[""INV-2026-104519""]",C0245,bank_charges,apply
-P03148,early_discount,"[""INV-2026-100653""]",C0197,early_payment_discount,apply
+P03148,early_discount,"[""INV-2026-100653""]",C0197,early_payment_discount,review
 P03149,exact_single,"[""INV-2026-106182""]",C0245,none,apply
 P03150,multi_invoice,"[""INV-2026-101151"", ""INV-2026-102883"", ""INV-2026-104119"", ""INV-2026-105137"", ""INV-2026-106464""]",C0197,none,apply
 P03151,duplicate_payment,[],C0144,none,review
@@ -3154,7 +3154,7 @@ P03152,no_reference,"[""INV-2026-106803""]",C0142,none,apply
 P03153,exact_single,"[""INV-2026-103425""]",C0142,none,apply
 P03154,bank_charges,"[""INV-2026-106035""]",C0017,bank_charges,apply
 P03155,bank_charges,"[""INV-2026-101361""]",C0245,bank_charges,apply
-P03156,early_discount,"[""INV-2026-105745""]",C0245,early_payment_discount,apply
+P03156,early_discount,"[""INV-2026-105745""]",C0245,early_payment_discount,review
 P03157,partial_payment,"[""INV-2026-104541""]",C0197,partial_payment,review
 P03158,typo_reference,"[""INV-2026-102729""]",C0245,none,apply
 P03159,dispute_short_pay,"[""INV-2026-104595""]",C0245,dispute,review
@@ -3209,12 +3209,12 @@ P03207,exact_single,"[""INV-2026-101084""]",C0142,none,apply
 P03208,exact_single,"[""INV-2026-102445""]",C0138,none,apply
 P03209,dispute_short_pay,"[""INV-2026-102139""]",C0245,dispute,review
 P03210,duplicate_payment,[],C0186,none,review
-P03211,early_discount,"[""INV-2026-105314""]",C0142,early_payment_discount,apply
+P03211,early_discount,"[""INV-2026-105314""]",C0142,early_payment_discount,review
 P03212,exact_single,"[""INV-2026-100660""]",C0138,none,apply
 P03213,exact_single,"[""INV-2026-105935""]",C0245,none,apply
 P03214,bank_charges,"[""INV-2026-104934""]",C0142,bank_charges,apply
 P03215,typo_reference,"[""INV-2026-100523""]",C0245,none,apply
-P03216,early_discount,"[""INV-2026-102299""]",C0245,early_payment_discount,apply
+P03216,early_discount,"[""INV-2026-102299""]",C0245,early_payment_discount,review
 P03217,no_reference,"[""INV-2026-105601""]",C0142,none,apply
 P03218,no_reference,"[""INV-2026-103573""]",C0197,none,apply
 P03219,unidentified,"[""INV-2026-105482""]",C0138,none,review
@@ -3275,7 +3275,7 @@ P03273,multi_invoice,"[""INV-2026-103785"", ""INV-2026-106990""]",C0197,none,app
 P03274,unidentified,"[""INV-2026-101438""]",C0197,none,review
 P03275,exact_single,"[""INV-2026-102562""]",C0245,none,apply
 P03276,multi_invoice,"[""INV-2026-102323"", ""INV-2026-102913"", ""INV-2026-105105"", ""INV-2026-105945"", ""INV-2026-106724""]",C0138,none,apply
-P03277,early_discount,"[""INV-2026-100432""]",C0245,early_payment_discount,apply
+P03277,early_discount,"[""INV-2026-100432""]",C0245,early_payment_discount,review
 P03278,exact_single,"[""INV-2026-100182""]",C0138,none,apply
 P03279,exact_single,"[""INV-2026-103309""]",C0138,none,apply
 P03280,typo_reference,"[""INV-2026-102033""]",C0138,none,apply
@@ -3295,7 +3295,7 @@ P03293,exact_single,"[""INV-2026-102750""]",C0138,none,apply
 P03294,exact_single,"[""INV-2026-101047""]",C0138,none,apply
 P03295,duplicate_payment,[],C0089,none,review
 P03296,exact_single,"[""INV-2026-105842""]",C0138,none,apply
-P03297,early_discount,"[""INV-2026-105256""]",C0138,early_payment_discount,apply
+P03297,early_discount,"[""INV-2026-105256""]",C0138,early_payment_discount,review
 P03298,exact_single,"[""INV-2026-103883""]",C0138,none,apply
 P03299,multi_invoice,"[""INV-2026-102806"", ""INV-2026-103948"", ""INV-2026-104623"", ""INV-2026-105034""]",C0197,none,apply
 P03300,multi_invoice,"[""INV-2026-100858"", ""INV-2026-105656""]",C0138,none,apply
@@ -3316,7 +3316,7 @@ P03314,bank_charges,"[""INV-2026-102173""]",C0138,bank_charges,apply
 P03315,exact_single,"[""INV-2026-103885""]",C0197,none,apply
 P03316,wrong_reference,"[""INV-2026-100092""]",C0197,none,review
 P03317,exact_single,"[""INV-2026-104295""]",C0138,none,apply
-P03318,early_discount,"[""INV-2026-103739""]",C0138,early_payment_discount,apply
+P03318,early_discount,"[""INV-2026-103739""]",C0138,early_payment_discount,review
 P03319,wrong_reference,"[""INV-2026-106147""]",C0138,none,review
 P03320,wrong_reference,"[""INV-2026-103049""]",C0197,none,review
 P03321,dispute_short_pay,"[""INV-2026-103790""]",C0197,dispute,review
@@ -3354,7 +3354,7 @@ P03352,exact_single,"[""INV-2026-105053""]",C0138,none,apply
 P03353,exact_single,"[""INV-2026-106108""]",C0197,none,apply
 P03354,unidentified,"[""INV-2026-100248""]",C0138,none,review
 P03355,bank_charges,"[""INV-2026-102581""]",C0138,bank_charges,apply
-P03356,early_discount,"[""INV-2026-103333""]",C0197,early_payment_discount,apply
+P03356,early_discount,"[""INV-2026-103333""]",C0197,early_payment_discount,review
 P03357,unidentified,"[""INV-2026-105682""]",C0138,none,review
 P03358,exact_single,"[""INV-2026-102761""]",C0197,none,apply
 P03359,exact_single,"[""INV-2026-101076""]",C0197,none,apply
@@ -3385,7 +3385,7 @@ P03383,exact_single,"[""INV-2026-104426""]",C0197,none,apply
 P03384,partial_payment,"[""INV-2026-103292""]",C0197,partial_payment,review
 P03385,multi_invoice,"[""INV-2026-103800"", ""INV-2026-105995"", ""INV-2026-106467"", ""INV-2026-106756""]",C0197,none,apply
 P03386,typo_reference,"[""INV-2026-103330""]",C0197,none,apply
-P03387,early_discount,"[""INV-2026-100177""]",C0138,early_payment_discount,apply
+P03387,early_discount,"[""INV-2026-100177""]",C0138,early_payment_discount,review
 P03388,multi_invoice,"[""INV-2026-100848"", ""INV-2026-101646"", ""INV-2026-103539"", ""INV-2026-106817""]",C0138,none,apply
 P03389,duplicate_payment,[],C0050,none,review
 P03390,exact_single,"[""INV-2026-103567""]",C0197,none,apply
@@ -3396,7 +3396,7 @@ P03394,exact_single,"[""INV-2026-100347""]",C0197,none,apply
 P03395,bank_charges,"[""INV-2026-105503""]",C0197,bank_charges,apply
 P03396,multi_invoice,"[""INV-2026-100813"", ""INV-2026-102290"", ""INV-2026-102966"", ""INV-2026-104891"", ""INV-2026-105881""]",C0138,none,apply
 P03397,multi_invoice,"[""INV-2026-101349"", ""INV-2026-105098""]",C0138,none,apply
-P03398,early_discount,"[""INV-2026-102155""]",C0197,early_payment_discount,apply
+P03398,early_discount,"[""INV-2026-102155""]",C0197,early_payment_discount,review
 P03399,unidentified,"[""INV-2026-101953""]",C0138,none,review
 P03400,exact_single,"[""INV-2026-106575""]",C0138,none,apply
 P03401,bank_charges,"[""INV-2026-100273""]",C0138,bank_charges,apply
@@ -3407,7 +3407,7 @@ P03405,partial_payment,"[""INV-2026-100402""]",C0138,partial_payment,review
 P03406,exact_single,"[""INV-2026-105867""]",C0138,none,apply
 P03407,exact_single,"[""INV-2026-105172""]",C0138,none,apply
 P03408,exact_single,"[""INV-2026-103177""]",C0197,none,apply
-P03409,early_discount,"[""INV-2026-103904""]",C0197,early_payment_discount,apply
+P03409,early_discount,"[""INV-2026-103904""]",C0197,early_payment_discount,review
 P03410,multi_invoice,"[""INV-2026-101027"", ""INV-2026-102829"", ""INV-2026-104103""]",C0138,none,apply
 P03411,typo_reference,"[""INV-2026-103093""]",C0197,none,apply
 P03412,exact_single,"[""INV-2026-102296""]",C0197,none,apply
@@ -3423,7 +3423,7 @@ P03421,wrong_reference,"[""INV-2026-106926""]",C0138,none,review
 P03422,exact_single,"[""INV-2026-103653""]",C0138,none,apply
 P03423,dispute_short_pay,"[""INV-2026-100051""]",C0197,dispute,review
 P03424,typo_reference,"[""INV-2026-104102""]",C0197,none,apply
-P03425,early_discount,"[""INV-2026-105538""]",C0138,early_payment_discount,apply
+P03425,early_discount,"[""INV-2026-105538""]",C0138,early_payment_discount,review
 P03426,unidentified,"[""INV-2026-102502""]",C0197,none,review
 P03427,exact_single,"[""INV-2026-100222""]",C0138,none,apply
 P03428,wrong_reference,"[""INV-2026-100830""]",C0138,none,review
@@ -3456,7 +3456,7 @@ P03454,early_discount,"[""INV-2026-106991""]",C0197,early_payment_discount,apply
 P03455,exact_single,"[""INV-2026-104789""]",C0138,none,apply
 P03456,typo_reference,"[""INV-2026-105899""]",C0197,none,apply
 P03457,exact_single,"[""INV-2026-105463""]",C0138,none,apply
-P03458,early_discount,"[""INV-2026-106643""]",C0138,early_payment_discount,apply
+P03458,early_discount,"[""INV-2026-106643""]",C0138,early_payment_discount,review
 P03459,exact_single,"[""INV-2026-105499""]",C0138,none,apply
 P03460,bank_charges,"[""INV-2026-102469""]",C0138,bank_charges,apply
 P03461,exact_single,"[""INV-2026-100226""]",C0197,none,apply
@@ -3482,8 +3482,8 @@ P03480,bank_charges,"[""INV-2026-102745""]",C0197,bank_charges,apply
 P03481,wrong_reference,"[""INV-2026-106311""]",C0197,none,review
 P03482,exact_single,"[""INV-2026-100779""]",C0197,none,apply
 P03483,no_reference,"[""INV-2026-106300""]",C0138,none,apply
-P03484,early_discount,"[""INV-2026-100554""]",C0138,early_payment_discount,apply
-P03485,early_discount,"[""INV-2026-106920""]",C0197,early_payment_discount,apply
+P03484,early_discount,"[""INV-2026-100554""]",C0138,early_payment_discount,review
+P03485,early_discount,"[""INV-2026-106920""]",C0197,early_payment_discount,review
 P03486,exact_single,"[""INV-2026-101864""]",C0138,none,apply
 P03487,exact_single,"[""INV-2026-102879""]",C0197,none,apply
 P03488,exact_single,"[""INV-2026-105869""]",C0138,none,apply
@@ -3542,7 +3542,7 @@ P03540,exact_single,"[""INV-2026-106505""]",C0197,none,apply
 P03541,exact_single,"[""INV-2026-102099""]",C0138,none,apply
 P03542,multi_invoice,"[""INV-2026-101462"", ""INV-2026-101920"", ""INV-2026-102675"", ""INV-2026-105996""]",C0197,none,apply
 P03543,multi_invoice,"[""INV-2026-100472"", ""INV-2026-102872"", ""INV-2026-103804"", ""INV-2026-104069"", ""INV-2026-106587""]",C0138,none,apply
-P03544,early_discount,"[""INV-2026-103578""]",C0138,early_payment_discount,apply
+P03544,early_discount,"[""INV-2026-103578""]",C0138,early_payment_discount,review
 P03545,no_reference,"[""INV-2026-104926""]",C0197,none,apply
 P03546,partial_payment,"[""INV-2026-103365""]",C0197,partial_payment,review
 P03547,exact_single,"[""INV-2026-102328""]",C0197,none,apply
@@ -3592,9 +3592,9 @@ P03590,exact_single,"[""INV-2026-106373""]",C0138,none,apply
 P03591,wrong_reference,"[""INV-2026-102013""]",C0197,none,review
 P03592,exact_single,"[""INV-2026-106302""]",C0138,none,apply
 P03593,multi_invoice,"[""INV-2026-101615"", ""INV-2026-102804"", ""INV-2026-104108"", ""INV-2026-105407""]",C0138,none,apply
-P03594,early_discount,"[""INV-2026-104540""]",C0197,early_payment_discount,apply
+P03594,early_discount,"[""INV-2026-104540""]",C0197,early_payment_discount,review
 P03595,typo_reference,"[""INV-2026-106964""]",C0138,none,apply
-P03596,early_discount,"[""INV-2026-100663""]",C0197,early_payment_discount,apply
+P03596,early_discount,"[""INV-2026-100663""]",C0197,early_payment_discount,review
 P03597,exact_single,"[""INV-2026-105674""]",C0138,none,apply
 P03598,exact_single,"[""INV-2026-106631""]",C0197,none,apply
 P03599,exact_single,"[""INV-2026-104837""]",C0138,none,apply
@@ -3610,7 +3610,7 @@ P03608,multi_invoice,"[""INV-2026-103279"", ""INV-2026-103870"", ""INV-2026-1056
 P03609,no_reference,"[""INV-2026-101859""]",C0138,none,apply
 P03610,exact_single,"[""INV-2026-100317""]",C0138,none,apply
 P03611,bank_charges,"[""INV-2026-100373""]",C0197,bank_charges,apply
-P03612,early_discount,"[""INV-2026-101784""]",C0197,early_payment_discount,apply
+P03612,early_discount,"[""INV-2026-101784""]",C0197,early_payment_discount,review
 P03613,duplicate_payment,[],C0138,none,review
 P03614,partial_payment,"[""INV-2026-103151""]",C0197,partial_payment,review
 P03615,multi_invoice,"[""INV-2026-100766"", ""INV-2026-101205"", ""INV-2026-105506""]",C0197,none,apply
@@ -3666,7 +3666,7 @@ P03664,exact_single,"[""INV-2026-102991""]",C0197,none,apply
 P03665,no_reference,"[""INV-2026-106707""]",C0138,none,apply
 P03666,typo_reference,"[""INV-2026-106191""]",C0138,none,apply
 P03667,no_reference,"[""INV-2026-103275""]",C0197,none,apply
-P03668,early_discount,"[""INV-2026-101526""]",C0138,early_payment_discount,apply
+P03668,early_discount,"[""INV-2026-101526""]",C0138,early_payment_discount,review
 P03669,dispute_short_pay,"[""INV-2026-106683""]",C0138,dispute,review
 P03670,no_reference,"[""INV-2026-104352""]",C0197,none,apply
 P03671,wrong_reference,"[""INV-2026-106157""]",C0138,none,review
@@ -3690,7 +3690,7 @@ P03688,duplicate_payment,[],C0057,none,review
 P03689,exact_single,"[""INV-2026-101367""]",C0138,none,apply
 P03690,multi_invoice,"[""INV-2026-101294"", ""INV-2026-101443"", ""INV-2026-102609"", ""INV-2026-103115"", ""INV-2026-104908""]",C0138,none,apply
 P03691,exact_single,"[""INV-2026-103796""]",C0138,none,apply
-P03692,early_discount,"[""INV-2026-103118""]",C0197,early_payment_discount,apply
+P03692,early_discount,"[""INV-2026-103118""]",C0197,early_payment_discount,review
 P03693,no_reference,"[""INV-2026-101605""]",C0138,none,apply
 P03694,exact_single,"[""INV-2026-104882""]",C0197,none,apply
 P03695,multi_invoice,"[""INV-2026-103574"", ""INV-2026-105847"", ""INV-2026-106877""]",C0138,none,apply
@@ -3703,8 +3703,8 @@ P03701,typo_reference,"[""INV-2026-103752""]",C0197,none,apply
 P03702,exact_single,"[""INV-2026-105420""]",C0197,none,apply
 P03703,exact_single,"[""INV-2026-101735""]",C0138,none,apply
 P03704,bank_charges,"[""INV-2026-101522""]",C0138,bank_charges,apply
-P03705,early_discount,"[""INV-2026-105066""]",C0197,early_payment_discount,apply
-P03706,early_discount,"[""INV-2026-106768""]",C0197,early_payment_discount,apply
+P03705,early_discount,"[""INV-2026-105066""]",C0197,early_payment_discount,review
+P03706,early_discount,"[""INV-2026-106768""]",C0197,early_payment_discount,review
 P03707,multi_invoice,"[""INV-2026-105026"", ""INV-2026-105214"", ""INV-2026-105225"", ""INV-2026-105718""]",C0138,none,apply
 P03708,exact_single,"[""INV-2026-102187""]",C0138,none,apply
 P03709,exact_single,"[""INV-2026-103962""]",C0197,none,apply
@@ -3732,7 +3732,7 @@ P03730,exact_single,"[""INV-2026-104983""]",C0138,none,apply
 P03731,multi_invoice,"[""INV-2026-100349"", ""INV-2026-101067"", ""INV-2026-103761"", ""INV-2026-104545"", ""INV-2026-105186""]",C0197,none,apply
 P03732,exact_single,"[""INV-2026-102759""]",C0197,none,apply
 P03733,exact_single,"[""INV-2026-106371""]",C0197,none,apply
-P03734,early_discount,"[""INV-2026-106079""]",C0138,early_payment_discount,apply
+P03734,early_discount,"[""INV-2026-106079""]",C0138,early_payment_discount,review
 P03735,multi_invoice,"[""INV-2026-100295"", ""INV-2026-100777"", ""INV-2026-104990"", ""INV-2026-105071""]",C0197,none,apply
 P03736,exact_single,"[""INV-2026-105059""]",C0138,none,apply
 P03737,wrong_reference,"[""INV-2026-104117""]",C0138,none,review
@@ -3740,15 +3740,15 @@ P03738,exact_single,"[""INV-2026-102701""]",C0197,none,apply
 P03739,exact_single,"[""INV-2026-102493""]",C0197,none,apply
 P03740,typo_reference,"[""INV-2026-101196""]",C0197,none,apply
 P03741,no_reference,"[""INV-2026-104508""]",C0138,none,apply
-P03742,early_discount,"[""INV-2026-102008""]",C0197,early_payment_discount,apply
+P03742,early_discount,"[""INV-2026-102008""]",C0197,early_payment_discount,review
 P03743,partial_payment,"[""INV-2026-105925""]",C0138,partial_payment,review
 P03744,multi_invoice,"[""INV-2026-100476"", ""INV-2026-103975""]",C0138,none,apply
 P03745,typo_reference,"[""INV-2026-103156""]",C0138,none,apply
 P03746,exact_single,"[""INV-2026-102452""]",C0197,none,apply
 P03747,bank_charges,"[""INV-2026-104184""]",C0138,bank_charges,apply
 P03748,unidentified,"[""INV-2026-105848""]",C0197,none,review
-P03749,early_discount,"[""INV-2026-105678""]",C0138,early_payment_discount,apply
-P03750,early_discount,"[""INV-2026-101310""]",C0138,early_payment_discount,apply
+P03749,early_discount,"[""INV-2026-105678""]",C0138,early_payment_discount,review
+P03750,early_discount,"[""INV-2026-101310""]",C0138,early_payment_discount,review
 P03751,multi_invoice,"[""INV-2026-102243"", ""INV-2026-102893"", ""INV-2026-106219""]",C0197,none,apply
 P03752,dispute_short_pay,"[""INV-2026-103609""]",C0197,dispute,review
 P03753,multi_invoice,"[""INV-2026-102127"", ""INV-2026-105459"", ""INV-2026-105473"", ""INV-2026-106306""]",C0138,none,apply
@@ -3826,18 +3826,18 @@ P03824,no_reference,"[""INV-2026-103134""]",C0197,none,apply
 P03825,typo_reference,"[""INV-2026-103852""]",C0197,none,apply
 P03826,multi_invoice,"[""INV-2026-101394"", ""INV-2026-104706"", ""INV-2026-105664"", ""INV-2026-105805""]",C0197,none,apply
 P03827,exact_single,"[""INV-2026-106004""]",C0197,none,apply
-P03828,early_discount,"[""INV-2026-102871""]",C0138,early_payment_discount,apply
+P03828,early_discount,"[""INV-2026-102871""]",C0138,early_payment_discount,review
 P03829,typo_reference,"[""INV-2026-100983""]",C0197,none,apply
 P03830,unidentified,"[""INV-2026-101314""]",C0138,none,review
 P03831,multi_invoice,"[""INV-2026-100844"", ""INV-2026-103257"", ""INV-2026-105276"", ""INV-2026-106747""]",C0197,none,apply
 P03832,multi_invoice,"[""INV-2026-102113"", ""INV-2026-102157"", ""INV-2026-105966""]",C0197,none,apply
 P03833,unidentified,"[""INV-2026-106356""]",C0197,none,review
-P03834,early_discount,"[""INV-2026-106709""]",C0138,early_payment_discount,apply
+P03834,early_discount,"[""INV-2026-106709""]",C0138,early_payment_discount,review
 P03835,exact_single,"[""INV-2026-103751""]",C0138,none,apply
 P03836,partial_payment,"[""INV-2026-104414""]",C0197,partial_payment,review
 P03837,exact_single,"[""INV-2026-106523""]",C0197,none,apply
 P03838,exact_single,"[""INV-2026-102401""]",C0197,none,apply
-P03839,early_discount,"[""INV-2026-105715""]",C0138,early_payment_discount,apply
+P03839,early_discount,"[""INV-2026-105715""]",C0138,early_payment_discount,review
 P03840,exact_single,"[""INV-2026-100933""]",C0138,none,apply
 P03841,typo_reference,"[""INV-2026-105725""]",C0138,none,apply
 P03842,multi_invoice,"[""INV-2026-101449"", ""INV-2026-101906"", ""INV-2026-103540"", ""INV-2026-103560""]",C0197,none,apply
@@ -3877,7 +3877,7 @@ P03875,exact_single,"[""INV-2026-106914""]",C0138,none,apply
 P03876,exact_single,"[""INV-2026-100084""]",C0138,none,apply
 P03877,no_reference,"[""INV-2026-103086""]",C0197,none,apply
 P03878,multi_invoice,"[""INV-2026-100238"", ""INV-2026-100827"", ""INV-2026-102592"", ""INV-2026-105557"", ""INV-2026-105690""]",C0138,none,apply
-P03879,early_discount,"[""INV-2026-104601""]",C0138,early_payment_discount,apply
+P03879,early_discount,"[""INV-2026-104601""]",C0138,early_payment_discount,review
 P03880,no_reference,"[""INV-2026-101943""]",C0197,none,apply
 P03881,no_reference,"[""INV-2026-105381""]",C0197,none,apply
 P03882,unidentified,"[""INV-2026-102456""]",C0197,none,review
@@ -3890,7 +3890,7 @@ P03888,multi_invoice,"[""INV-2026-100680"", ""INV-2026-101270"", ""INV-2026-1015
 P03889,exact_single,"[""INV-2026-105469""]",C0138,none,apply
 P03890,multi_invoice,"[""INV-2026-101492"", ""INV-2026-103568"", ""INV-2026-104018"", ""INV-2026-104027"", ""INV-2026-105153""]",C0197,none,apply
 P03891,bank_charges,"[""INV-2026-100620""]",C0138,bank_charges,apply
-P03892,early_discount,"[""INV-2026-105871""]",C0197,early_payment_discount,apply
+P03892,early_discount,"[""INV-2026-105871""]",C0197,early_payment_discount,review
 P03893,multi_invoice,"[""INV-2026-103368"", ""INV-2026-104081"", ""INV-2026-104331"", ""INV-2026-105180""]",C0138,none,apply
 P03894,typo_reference,"[""INV-2026-102941""]",C0197,none,apply
 P03895,exact_single,"[""INV-2026-100131""]",C0138,none,apply
@@ -3949,17 +3949,17 @@ P03947,unidentified,"[""INV-2026-104756""]",C0138,none,review
 P03948,multi_invoice,"[""INV-2026-102085"", ""INV-2026-102245"", ""INV-2026-104301""]",C0138,none,apply
 P03949,exact_single,"[""INV-2026-100287""]",C0138,none,apply
 P03950,exact_single,"[""INV-2026-104517""]",C0138,none,apply
-P03951,early_discount,"[""INV-2026-100752""]",C0197,early_payment_discount,apply
+P03951,early_discount,"[""INV-2026-100752""]",C0197,early_payment_discount,review
 P03952,exact_single,"[""INV-2026-104886""]",C0138,none,apply
 P03953,unidentified,"[""INV-2026-101354""]",C0138,none,review
 P03954,typo_reference,"[""INV-2026-106487""]",C0197,none,apply
-P03955,early_discount,"[""INV-2026-101601""]",C0138,early_payment_discount,apply
+P03955,early_discount,"[""INV-2026-101601""]",C0138,early_payment_discount,review
 P03956,typo_reference,"[""INV-2026-103821""]",C0138,none,apply
 P03957,multi_invoice,"[""INV-2026-102583"", ""INV-2026-104455""]",C0138,none,apply
 P03958,dispute_short_pay,"[""INV-2026-106350""]",C0138,dispute,review
 P03959,exact_single,"[""INV-2026-101392""]",C0138,none,apply
 P03960,bank_charges,"[""INV-2026-100024""]",C0197,bank_charges,apply
-P03961,early_discount,"[""INV-2026-100534""]",C0138,early_payment_discount,apply
+P03961,early_discount,"[""INV-2026-100534""]",C0138,early_payment_discount,review
 P03962,bank_charges,"[""INV-2026-106316""]",C0197,bank_charges,apply
 P03963,typo_reference,"[""INV-2026-101848""]",C0197,none,apply
 P03964,typo_reference,"[""INV-2026-102994""]",C0197,none,apply

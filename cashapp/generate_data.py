@@ -18,6 +18,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from .matcher import DISCOUNT_DAYS
+
 PREFIXES = ["Lumen", "Harbour", "Orchid", "Meridian", "Straits", "Kestrel", "Banyan", "Nimbus",
             "Pinnacle", "Sapphire", "Tanjong", "Raffles", "Coral", "Summit", "Vertex", "Jade",
             "Monsoon", "Lotus", "Equator", "Halcyon", "Aurora", "Cobalt", "Granite", "Marina"]
@@ -233,6 +235,11 @@ def generate(n_customers: int = 300, n_invoices: int = 7000, n_payments: int = 4
         # Ground truth: what a careful accountant would do with this line.
         expected = "apply" if scen not in ("unidentified", "duplicate_payment", "partial_payment",
                                            "dispute_short_pay", "wrong_reference") else "review"
+        # A discount is earned only inside the 2/10 window. Taken late, it is a short payment to query.
+        if scen == "early_discount":
+            age = (date.fromisoformat(value_date) - date.fromisoformat(rows.iloc[0].invoice_date)).days
+            if not 0 <= age <= DISCOUNT_DAYS:
+                expected = "review"
         truth.append({
             "payment_id": pay_id, "scenario": scen,
             "true_invoices": json.dumps(sorted(rows.invoice_no.tolist())) if scen != "duplicate_payment" else "[]",

@@ -1,7 +1,7 @@
 {
   "rules": {
     "payments": 797,
-    "auto_recall": 0.5578,
+    "auto_recall": 0.5816,
     "auto_match_rate": 0.4605,
     "auto_match_rate_by_value": 0.5128,
     "auto_precision": 1.0,
@@ -12,48 +12,48 @@
   },
   "rules_plus": {
     "payments": 797,
-    "auto_recall": 0.7462,
-    "auto_match_rate": 0.6161,
-    "auto_match_rate_by_value": 0.6586,
+    "auto_recall": 0.7306,
+    "auto_match_rate": 0.5784,
+    "auto_match_rate_by_value": 0.6213,
     "auto_precision": 1.0,
     "misapplications": 0,
     "review_rate": 0.0,
-    "exception_or_manual_rate": 0.3839,
-    "est_hours_saved_per_1000_lines": 41.1
+    "exception_or_manual_rate": 0.4216,
+    "est_hours_saved_per_1000_lines": 38.6
   },
   "ml_only": {
     "payments": 797,
-    "auto_recall": 0.7751,
-    "auto_match_rate": 0.6399,
-    "auto_match_rate_by_value": 0.6842,
+    "auto_recall": 0.7639,
+    "auto_match_rate": 0.6048,
+    "auto_match_rate_by_value": 0.6549,
     "auto_precision": 1.0,
     "misapplications": 0,
-    "review_rate": 0.2196,
+    "review_rate": 0.2547,
     "exception_or_manual_rate": 0.1405,
-    "est_hours_saved_per_1000_lines": 42.4
+    "est_hours_saved_per_1000_lines": 41.6
   },
   "ml": {
     "payments": 797,
-    "auto_recall": 0.7796,
-    "auto_match_rate": 0.6437,
-    "auto_match_rate_by_value": 0.6938,
+    "auto_recall": 0.7655,
+    "auto_match_rate": 0.606,
+    "auto_match_rate_by_value": 0.6565,
     "auto_precision": 1.0,
     "misapplications": 0,
-    "review_rate": 0.2158,
+    "review_rate": 0.2535,
     "exception_or_manual_rate": 0.1405,
-    "est_hours_saved_per_1000_lines": 42.5
+    "est_hours_saved_per_1000_lines": 41.6
   },
-  "rules_plus_validation_precision": 0.998,
+  "rules_plus_validation_precision": 0.9978,
   "review_queue": {
-    "items": 172,
-    "top1_suggestion_correct": 0.787,
-    "top3_contains_correct": 0.8639
+    "items": 202,
+    "top1_suggestion_correct": 0.8191,
+    "top3_contains_correct": 0.8844
   },
   "by_scenario_ml": {
     "bank_charges": {
-      "auto_applied": 1.0,
+      "auto_applied": 0.953,
       "exception": 0.0,
-      "review": 0.0
+      "review": 0.047
     },
     "dispute_short_pay": {
       "auto_applied": 0.0,
@@ -66,9 +66,9 @@
       "review": 0.111
     },
     "early_discount": {
-      "auto_applied": 1.0,
+      "auto_applied": 0.036,
       "exception": 0.0,
-      "review": 0.0
+      "review": 0.964
     },
     "exact_single": {
       "auto_applied": 1.0,

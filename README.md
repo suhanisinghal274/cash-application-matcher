@@ -2,31 +2,55 @@
 
 **Matching incoming bank payments to open invoices, automatically where it's safe, and with a person where it isn't.**
 
-On 800 held-out payment lines of synthetic order-to-cash data:
+On 797 held-out payment lines of synthetic order-to-cash data:
 
 | | Exact-reference rule | + typo repair, customer ID, fee tolerance | ML scoring + controls | **Final: ML, or rule and ML agree** |
 |---|---|---|---|---|
-| Lines auto-applied | 46.1% | 61.6% | 64.0% | **64.4%** |
-| Value auto-applied | 51.3% | 65.9% | 68.4% | **69.4%** |
+| Lines auto-applied | 46.1% | 57.8% | 60.5% | **60.6%** |
+| Value auto-applied | 51.3% | 62.1% | 65.5% | **65.6%** |
 | Precision of auto-applications | 100.00% | 100.00% | 100.00% | **100.00%** |
-| Recall (auto-applicable lines that were auto-applied) | 55.8% | 74.6% | 77.5% | **78.0%** |
+| Recall (auto-applicable lines that were auto-applied) | 58.2% | 73.1% | 76.4% | **76.5%** |
 | Wrong auto-applications | 0 | 0 | 0 | **0** |
-| Sent to review (with suggestions) | – | – | 22.0% | 21.6% |
-| Left for full manual work | 53.9% | 38.4% | 14.1% | 14.1% |
-| Analyst hours saved per 1,000 lines* | 30.7 | 41.1 | 42.4 | **42.5** |
+| Sent to review (with suggestions) | – | – | 25.5% | 25.4% |
+| Left for full manual work | 53.9% | 42.2% | 14.1% | 14.1% |
+| Analyst hours saved per 1,000 lines* | 30.7 | 38.6 | 41.6 | **41.6** |
 
-Zero wrong postings in 513 held-out automatic applications doesn't prove the error rate is zero. By the
-"rule of three", it puts a 95% upper bound of about 3/513 on it, so read the precision as **at least ~99.42%**.
+Zero wrong postings in 483 held-out automatic applications doesn't prove the error rate is zero. By the
+"rule of three", it puts a 95% upper bound of about 3/483 on it, so read the precision as **at least ~99.38%**.
 The final engine applies the deterministic rule's pick only when the model also scores it at least 0.5, and anything else
 only above the model threshold. Compared with the exact-reference rule, it leaves 14.1% of lines for full
 manual work instead of 53.9%, and gives a reviewer a ranked suggestion for most of the rest.
 
 \*Assumes 4 minutes to apply a line by hand, 1.5 minutes to approve a suggested match, 8 minutes to research an exception. Change them in `cashapp/evaluate.py`.
 
-In the review queue, the engine's top suggestion is correct 78.7% of the time,
-and the right match is in its top three 86.4% of the time.
+In the review queue, the engine's top suggestion is correct 81.9% of the time,
+and the right match is in its top three 88.4% of the time.
 
 ![Dashboard](docs/dashboard.png)
+
+## A control failure, found and fixed (v1.1)
+
+Version 1.0 reported 64.4% auto-applied with zero wrong postings in 513. **That zero was wrong, because the answer key was
+wrong in the same way as the engine.** Both accepted any 2% deduction as an early-payment discount without checking when
+the customer paid. Under "2/10" terms the discount is earned only within 10 days of the invoice date.
+
+| Held-out lines | v1.0, original key | v1.0, corrected key | v1.1, corrected key |
+|---|---|---|---|
+| Lines auto-applied | 64.4% | 64.4% | 60.6% |
+| Wrong auto-applications | 0 of 513 | **27 of 513** | 0 of 483 |
+| Precision (target 99.5%) | 100.00% | **94.74%** | 100.00% |
+
+Across the full 4,000 lines, 167 of 178 discounts were unearned: 156 paid after day 10 and 11 dated before their invoice.
+
+- **Control:** a discount posts automatically only if every invoice is 0-10 days old on the value date. Otherwise a person decides.
+- **The less obvious leak:** 2% of a small invoice is under the 50 bank-fee limit, so a late discount could still have posted
+  as a "fee". Discounts are now tested before fees, and the SQL report uses the same definition instead of its own.
+- **Tests:** `tests/test_discount_control.py` covers day 10 and day 11, small invoices, mixed-age invoices and real bank fees.
+
+The match itself (which invoice was paid) was right in all 27 cases. What was wrong was giving away the 2% without anyone deciding to.
+
+**The cost:** coverage falls by 30 lines, not 27. Three genuine bank fees came to about 2% with no wording to say so,
+so they now go to a person too.
 
 ## The business problem
 
@@ -86,7 +110,7 @@ flowchart LR
 2. **Reference extraction.** Invoice numbers in any format (`INV-2026-101234`, `inv 2026-101234`, `#101234`), plus repair of one mistyped or swapped digit when only one real invoice fits.
 3. **Candidate matches.** Referenced invoices; referenced invoices plus the one the customer forgot to quote; single open invoices with a matching amount; combinations of up to five open invoices that sum to the payment.
 4. **Scoring.** A gradient-boosted classifier, trained on past reconciled payments, scores each candidate on 25 features: reference evidence, amount difference, fee or discount pattern, customer-name similarity, ambiguity, currency, invoice status.
-5. **Controls (fixed rules, not model output).** Auto-apply only if every invoice is still open, currencies match, all invoices belong to one customer, the remittance cites no other invoice, there is no partial-payment or dispute wording, and any difference is an exact match, a bank fee ≤ 50, or the 2% discount.
+5. **Controls (fixed rules, not model output).** Auto-apply only if every invoice is still open, currencies match, all invoices belong to one customer, the remittance cites no other invoice, there is no partial-payment or dispute wording, and any difference is an exact match, a bank fee ≤ 50, or a 2% discount taken within 10 days of the invoice date.
 6. **Threshold set by precision.** Auto-apply when the model score clears a threshold, or when the deterministic reference rule and the model pick the same invoices (model score ≥ 0.5). On a validation split, the lowest threshold that keeps auto-application precision ≥ 99.5% is chosen (0.97).
 7. **Review assistant (optional, Claude).** For each review item, Claude reads the remittance and the candidates and returns a recommended match, a deduction reason code, an action and a two-sentence explanation. Code checks that the recommended candidate exists. **Claude never posts anything. A person approves.**
 
@@ -97,6 +121,7 @@ flowchart LR
 | Applying cash to the wrong invoice | Precision-based threshold; ambiguous items go to review |
 | Paying an already-settled invoice twice | Settled-invoice check sends it to exception as a possible duplicate |
 | Writing off too much | Fee tolerance (≤ 50) and discount rate (2%) are fixed policy in code |
+| Giving away discounts that were not earned | 2% accepted only 0-10 days after the invoice date; later ones go to review |
 | Disputes and partial payments | Always held for a person, whatever the score |
 | AI making things up | Claude only chooses among engine candidates; ids are validated; it can't post |
 | Confidential data | Synthetic data only. Real use would need the company's approved AI environment |
@@ -112,6 +137,7 @@ would also be separate from the person who approves its threshold changes.
 |---|---|
 | `invoices`, `score` | what was matched and how confident the model was |
 | `decision`, `reason`, `control_result` | auto-applied / review / exception, and which control allowed or blocked it |
+| `deduction_type` | none, bank charge, earned discount, unearned discount or unexplained |
 | `decided_by` | engine version and threshold, or the analyst queue it is waiting in |
 | `decided_at` | timestamp of the run |
 | `approval_status` | auto-posted under policy, or awaiting analyst approval |
@@ -131,6 +157,7 @@ would also be separate from the person who approves its threshold changes.
 - Exception reasons (the improvement backlog)
 - Auto-match rate by customer (who to ask for better remittance advice)
 - Deductions taken (bank fees, discounts)
+- Unearned discounts held for review, by how late they were
 - AR ageing after the run, and DSO
 
 ## Context: why this matters at Apple's scale
@@ -148,6 +175,7 @@ python -m cashapp.evaluate           # train, choose threshold, score three laye
 python -m cashapp.build_db           # SQLite + finance queries + Tableau extracts
 python -m cashapp.make_figures      # summary image + LinkedIn carousel PDF
 streamlit run app/streamlit_app.py   # interactive dashboard
+python -m pytest tests               # control tests (pip install pytest)
 ```
 
 Optional Claude review assistant (`ant auth login`, or set `ANTHROPIC_API_KEY`):
@@ -160,6 +188,9 @@ python -m cashapp.review_assistant --limit 60    # run on 60 held-out review ite
 ## Limits, stated honestly
 
 - **Synthetic data.** Scenario mix and messiness are my assumptions. Real remittances also arrive as PDFs, emails and lockbox files.
+- **Discount terms are assumed.** The data has no discount terms per customer, so one 2/10 policy applies to everyone.
+- **The fee limit ignores currency.** It is 50 units of any currency, so it is far tighter for JPY than for USD.
+- **Some generated payments predate their invoice.** The generator picks the two dates independently.
 - **Single batch.** Real cash application runs daily against a changing open-items list, with customer-specific learning over time.
 - **Time savings are estimates** from stated handling times, not measurements.
 - **The next steps** would be: shadow mode alongside a real team, customer-specific alias and deduction learning, reading remittance PDFs, and duplicate-payment detection across days.
@@ -174,6 +205,7 @@ cashapp/review_assistant.py  optional Claude reviewer's assistant
 cashapp/build_db.py          SQLite load and Tableau exports
 sql/queries.sql              finance reporting queries
 app/streamlit_app.py         dashboard
+tests/                       discount-control tests
 analysis/                    Apple working capital from SEC 10-K data
 docs/finance-ops-primer.md   O2C / P2P / R2R notes, metrics, controls
 ```

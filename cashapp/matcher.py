@@ -26,7 +26,34 @@ DEDUCTION_WORDS = ["less", "chg", "charge", "fee", "disc", "deduct", "net of", "
 POLICY_REVIEW_WORDS = ["partial", "instal", "part payment", "dispute", "disputed", "withheld",
                        "damaged", "credit note", "short paid"]
 BANK_FEE_MAX = 50.0          # small wire fees are written off automatically
-DISCOUNT_RATE = 0.02         # 2% early-payment discount is a standard term
+DISCOUNT_RATE = 0.02         # 2% early-payment discount ...
+DISCOUNT_DAYS = 10           # ... earned only if paid within 10 days of the invoice date ("2/10")
+DISCOUNT_WORDS = ["disc", "2/10"]
+FEE_WORDS = ["fee", "chg", "charge"]
+
+
+def classify_deduction(total: float, paid: float, text: str, invoice_dates, value_date) -> str:
+    """Name the short-payment under policy. The single definition used by the rules, the controls and the SQL.
+
+    Returns none | bank_charges | early_payment_discount | unearned_discount | overpayment | unexplained.
+    Discounts are tested before fees: 2% of a small invoice is under the fee limit, so testing fees
+    first would let a late discount through as a bank charge.
+    """
+    diff, text = total - paid, (text or "").lower()
+    if abs(diff) <= 0.01:
+        return "none"
+    if diff < 0:
+        return "overpayment"
+    is_2pct = abs(diff / total - DISCOUNT_RATE) < 0.001
+    says_discount = any(w in text for w in DISCOUNT_WORDS)
+    says_fee = any(w in text for w in FEE_WORDS)
+    if says_discount or (is_2pct and not says_fee):
+        if not is_2pct:
+            return "unexplained"            # claims a discount, but not at the agreed rate
+        paid_on = pd.Timestamp(value_date)
+        ages = [(paid_on - pd.Timestamp(d)).days for d in invoice_dates]
+        return "early_payment_discount" if all(0 <= a <= DISCOUNT_DAYS for a in ages) else "unearned_discount"
+    return "bank_charges" if diff <= BANK_FEE_MAX else "unexplained"
 
 
 def norm_name(s: str) -> str:
@@ -242,6 +269,8 @@ class Matcher:
             "src_ref_plus": float(p.source == "ref_plus"),
             "src_amount": float(p.source == "amount"),
             "src_subset": float(p.source == "subset"),
+            # Used by the controls only. Not in FEATURES, so the model never sees it.
+            "deduction_type": classify_deduction(total, amt, pay.remittance_text, rows.invoice_date, pay.value_date),
         }
 
 
@@ -280,6 +309,8 @@ def controls_pass(f: pd.Series) -> tuple[bool, str]:
         return False, "remittance quotes an invoice that is not in this match"
     if f.diff_pct > 0.0001:
         return False, "overpayment: needs a person"
-    if not (f.exact_amount or f.fee_like or f.discount_like):
+    if f.deduction_type == "unearned_discount":
+        return False, f"2% discount taken outside the {DISCOUNT_DAYS}-day window"
+    if f.deduction_type not in ("none", "bank_charges", "early_payment_discount"):
         return False, "unexplained short payment"
     return True, "ok"

@@ -1,7 +1,7 @@
 age_bucket,decision,bank_lines,value_sgd
 0-7 days,exception,111,436403.49
-0-7 days,review,223,1736271.38
+0-7 days,review,258,1922899.8
 15-30 days,exception,261,1036570.2
-15-30 days,review,472,3164304.58
+15-30 days,review,569,3618716.91
 8-14 days,exception,109,425548.15
-8-14 days,review,188,1179785.77
+8-14 days,review,226,1314141.12

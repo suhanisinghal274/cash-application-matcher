@@ -41,6 +41,7 @@ CREATE TABLE match_results (
     score             REAL,                     -- model confidence for the top candidate
     reason            TEXT,                     -- why it was posted, or why a person must look
     suggestions       TEXT,                     -- JSON: top-3 candidates shown to the reviewer
+    deduction_type    TEXT,                     -- none / bank_charges / early_payment_discount / unearned_discount / ...
     value_date        TEXT,
     payer_name        TEXT,
     currency          TEXT,

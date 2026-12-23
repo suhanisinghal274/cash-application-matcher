@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-from .matcher import FEATURES, Matcher, build_proposals, controls_pass
+from .matcher import FEATURES, Matcher, build_proposals, classify_deduction, controls_pass
 
 DATA, OUT = Path("data"), Path("outputs")
 TARGET_PRECISION = 0.995          # a wrong auto-application costs far more than a manual one
@@ -45,7 +45,7 @@ def decide(props: pd.DataFrame, payments: pd.DataFrame, threshold: float, review
     for pay in payments.itertuples(index=False):
         if pay.payment_id not in best.groups:
             out.append({"payment_id": pay.payment_id, "decision": "exception", "invoices": "[]",
-                        "score": 0.0, "reason": "no candidate invoices found (unapplied cash)"})
+                        "score": 0.0, "reason": "no candidate invoices found (unapplied cash)", "deduction_type": None})
             continue
         g = best.get_group(pay.payment_id)
         top = g.iloc[0]
@@ -64,7 +64,8 @@ def decide(props: pd.DataFrame, payments: pd.DataFrame, threshold: float, review
             decision, reason = "exception", "no confident candidate (unapplied cash)"
         sugg = [{"invoices": json.loads(r.invoices), "score": round(float(r.score), 3)} for r in g.head(3).itertuples()]
         out.append({"payment_id": pay.payment_id, "decision": decision, "invoices": top.invoices,
-                    "score": float(top.score), "reason": reason, "suggestions": json.dumps(sugg)})
+                    "score": float(top.score), "reason": reason, "suggestions": json.dumps(sugg),
+                    "deduction_type": top.deduction_type})
     return pd.DataFrame(out)
 
 
@@ -84,7 +85,8 @@ def rules_layer(matcher: Matcher, payments: pd.DataFrame, plus: bool) -> pd.Data
             same = (rows.status == "open").all() and (rows.currency == pay.currency).all() and rows.customer_id.nunique() == 1
             if plus:
                 text = (pay.remittance_text or "").lower()
-                tol_ok = abs(diff) <= 0.01 or 0 < diff <= 50 or abs(diff / total - 0.02) < 0.001
+                tol_ok = classify_deduction(total, float(pay.amount), pay.remittance_text, rows.invoice_date,
+                                            pay.value_date) in ("none", "bank_charges", "early_payment_discount")
                 policy = any(w in text for w in ["partial", "instal", "part payment", "dispute", "withheld", "damaged", "short paid"])
                 ok = same and tol_ok and not policy
             else:
@@ -120,7 +122,7 @@ def score_layer(dec: pd.DataFrame, truth: pd.DataFrame, payments: pd.DataFrame) 
     }
 
 
-ENGINE_VERSION = "cash-app-engine 1.0"
+ENGINE_VERSION = "cash-app-engine 1.1"   # 1.1: discounts must be inside the discount window
 
 
 def add_audit_fields(dec: pd.DataFrame, threshold: float) -> pd.DataFrame:
