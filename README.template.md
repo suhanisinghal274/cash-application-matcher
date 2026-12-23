@@ -2,7 +2,7 @@
 
 **Matching incoming bank payments to open invoices, automatically where it's safe, and with a person where it isn't.**
 
-> **Also here:** a one-page memo, [Apple's cash cycle barely moved in FY2026. Its component stock grew fivefold.](analysis/apple-inventory-memo/README.md)
+> **Also here:** a one-page memo, [Apple's cash cycle barely moved in FY2026. Its component stock grew fivefold.](analysis/apple-inventory-memo/README.md) and its [Tableau dashboard](https://public.tableau.com/app/profile/suhani.singhal7578/viz/AppleFY2026InventoryBuild/Dashboard1).
 
 On {{ml.payments}} held-out payment lines of synthetic order-to-cash data:
 

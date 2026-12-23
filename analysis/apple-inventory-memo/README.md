@@ -1,6 +1,6 @@
 # Apple's cash cycle barely moved in FY2026. Its component stock grew fivefold.
 
-**Suhani Singhal** | December 2026 | Source: Apple SEC filings and Q4 FY2026 earnings call
+**Suhani Singhal** | December 2026 | [Interactive Tableau dashboard](https://public.tableau.com/app/profile/suhani.singhal7578/viz/AppleFY2026InventoryBuild/Dashboard1) | Source: Apple SEC filings and Q4 FY2026 earnings call
 
 **The point.** Apple's cash conversion cycle went from −71 to −67 days in FY2026, which looks like a quiet year. Underneath, inventory rose from $5.7bn to $14.5bn, the highest quarter-end figure in the SEC's structured data (back to 2008). If inventory days had stayed at the FY2025 level, Apple would hold about **$8.2bn** less stock.
 
