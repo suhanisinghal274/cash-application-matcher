@@ -56,6 +56,27 @@ The match itself (which invoice was paid) was right in all 27 cases. What was wr
 **The cost:** coverage falls by 30 lines, not 27. Three genuine bank fees came to about 2% with no wording to say so,
 so they now go to a person too.
 
+## Design decisions
+
+**Why cash application.** I was studying system design and financial payment workflows, and the blog posts I read on them
+gave me the reason to build this. It is high-volume, rule-heavy work where the last stretch still needs judgement.
+Mistakes reach the customer's balance, so automation needs controls as well as accuracy.
+
+**Precision before coverage.** A missed match costs a few minutes of review. A wrong one misstates the customer's open
+invoices and can send a reminder to someone who has paid. So the target is 99.5% precision, and coverage is whatever that
+allows. Even 99.5% permits 5 errors per 1,000 automatic postings, so a real team should set it from its own error costs.
+
+**Treat a perfect score as a warning.** I noticed the discount error behind version 1.0's zero wrong postings: the answer
+key and the engine shared the same mistake. Correcting the key revealed 27 wrong postings in 513, and the fix cost 3.8
+points of coverage. Test labels need checking against policy, independently of the engine.
+
+**AI suggests, rules decide, people approve.** The model ranks matches, but fixed rules can block any posting. Claude only
+comments on items in the review queue. Disputes and partial payments always go to a person, because they are commercial decisions.
+
+**What real data would change.** I would start in shadow mode, comparing the engine's picks with the team's actual postings.
+Then I would add discount terms per customer, fee limits per currency, and separate results by customer and payment type,
+since an average can hide one failing group.
+
 ## The business problem
 
 A finance shared-service centre receives thousands of customer payments a month. Each one has to be
