@@ -1,5 +1,7 @@
 # Cash Application Matcher
 
+[![Tests](https://github.com/suhanisinghal274/cash-application-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/suhanisinghal274/cash-application-matcher/actions/workflows/ci.yml)
+
 **Matching incoming bank payments to open invoices, automatically where it's safe, and with a person where it isn't.**
 
 > **Also here:** a one-page memo, [Apple's cash cycle barely moved in FY2026. Its component stock grew fivefold.](analysis/apple-inventory-memo/README.md) and its [Tableau dashboard](https://public.tableau.com/app/profile/suhani.singhal7578/viz/AppleFY2026InventoryBuild/Dashboard1).
@@ -196,6 +198,8 @@ python -m cashapp.review_assistant --limit 60    # run on 60 held-out review ite
 - **Single batch.** Real cash application runs daily against a changing open-items list, with customer-specific learning over time.
 - **Time savings are estimates** from stated handling times, not measurements.
 - **The next steps** would be: shadow mode alongside a real team, customer-specific alias and deduction learning, reading remittance PDFs, and duplicate-payment detection across days.
+
+Built with Claude (Anthropic) as an AI pair-programmer.
 
 ## Repository
 
